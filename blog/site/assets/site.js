@@ -27,9 +27,7 @@
       notesTitle: "Notlar",
       aboutTitle: "Hakkında",
       aboutText: "Let's Optimize Something; yapay zeka, istatistik, yazılım, deneyler ve teknik kararlar üzerine kişisel bir journal.",
-      footer: "Let's Optimize Something / teknik yazılar",
-      types: { article: "yazı", project: "proje", note: "not" },
-      related: "Bu projeyle ilgili yazılar"
+      footer: "Let's Optimize Something / technical writing"
     },
     en: {
       identity: "Let's Optimize Something",
@@ -50,13 +48,9 @@
       notesTitle: "Notes",
       aboutTitle: "About",
       aboutText: "Let's Optimize Something is a personal technical journal about artificial intelligence, statistics, software, experiments and technical decisions.",
-      footer: "Let's Optimize Something / technical writing",
-      types: { article: "article", project: "project", note: "note" },
-      related: "Writing in this project"
+      footer: "Let's Optimize Something / technical writing"
     }
   };
-  // Project display names by slug, from the project entries of this locale (filled once content loads).
-  const projectNames = {};
 
   function pathFor(entry) {
     if (entry.type === "project") return `/${entry.locale}/projects/${entry.slug}/`;
@@ -138,12 +132,8 @@
     });
   }
 
-  function typeLabel(type) {
-    return ui[locale].types[type] || type;
-  }
-
   function entryMeta(entry) {
-    return [formatDate(entry), projectNames[entry.project] || entry.project, typeLabel(entry.type), entry.reading_time].filter(Boolean).join(" / ");
+    return [formatDate(entry), entry.project, entry.type, entry.reading_time].filter(Boolean).join(" / ");
   }
 
   function renderEntryLink(entry, className = "archive-row") {
@@ -187,6 +177,7 @@
     const copy = ui[locale];
     const title = type === "project" ? copy.projectsTitle : type === "note" ? copy.notesTitle : copy.archive;
     setText("[data-index-title]", title);
+    setText("[data-index-description]", copy.empty);
     setText("[data-footer-copy]", copy.footer);
     const list = document.querySelector("[data-entry-list]");
     const published = entries.filter((entry) => entry.locale === locale && entry.type === type && entry.status !== "draft");
@@ -206,7 +197,6 @@
   function renderBlock(block) {
     if (block.type === "paragraph") return `<p>${block.text}</p>`;
     if (block.type === "math") return `<div class="math-block" role="img" aria-label="Mathematical expression"><code>${block.latex}</code></div>`;
-    if (block.type === "sourceContext") return `<aside class="source-context"><strong>Source context</strong><p>${block.text}</p></aside>`;
     if (block.type === "heading") return `<h${block.level}>${block.text}</h${block.level}>`;
     if (block.type === "list") return `<ul>${block.items.map((item) => `<li>${item}</li>`).join("")}</ul>`;
     if (block.type === "quote") return `<blockquote>${block.text}</blockquote>`;
@@ -225,16 +215,12 @@
     const entry = entries.find((item) => item.locale === locale && item.slug === slug && item.type === type);
     if (!entry) return;
     setupNav(entry);
-    setText("[data-detail-kicker]", typeLabel(entry.type));
+    setText("[data-detail-kicker]", entry.type);
     setText("[data-detail-title]", entry.title);
     setText("[data-detail-description]", entry.description);
     setText("[data-detail-meta]", entryMeta(entry));
     const body = document.querySelector("[data-detail-body]");
     if (body) body.innerHTML = entry.body.map(renderBlock).join("");
-    if (body && type === "project") {
-      const related = entries.filter((item) => item.locale === locale && item.type === "article" && item.project === entry.slug && item.status !== "draft");
-      if (related.length) body.insertAdjacentHTML("beforeend", `<h2>${ui[locale].related}</h2><div class="archive-list">${related.map((item) => renderEntryLink(item)).join("")}</div>`);
-    }
     setText("[data-footer-copy]", ui[locale].footer);
   }
 
@@ -541,7 +527,6 @@
 
   loadContent()
     .then(({ entries }) => {
-      entries.filter((entry) => entry.type === "project" && entry.locale === locale).forEach((entry) => { projectNames[entry.slug] = entry.title; });
       if (pageType === "home") renderHome(entries);
       if (pageType === "writing") renderIndex(entries, "article");
       if (pageType === "notes") renderIndex(entries, "note");

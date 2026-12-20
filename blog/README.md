@@ -1,10 +1,11 @@
 # Let's Optimize Something
 
-Recovered local source snapshot from `Desktop/atropos/site` on 2026-12-20.
-The original publishing repository could not be identified. At the user's
-suggestion this snapshot is staged under `athena-research/blog/` for draft PR
-review; `athena-research/main` did not previously contain a blog. This snapshot
-has not been deployed and is not connected to Cloudflare or a deployment workflow.
+Static blog source under `athena-research/blog/`. The initial recovery from
+`Desktop/atropos/site` was stale. Before deployment on 2026-12-20, it was replaced
+with a snapshot of the live site at https://letsoptimizesomething.blog so existing
+articles (including Council Ablation) are preserved. `tests/production-baseline.json`
+records the 107 public page/asset hashes, existing content digest, feed GUIDs
+and sitemap URLs used to verify this. No automatic deployment workflow is enabled.
 
 The site is plain static HTML. `site/data/content.json` contains entry metadata
 and structured article bodies. `site/assets/site.js` renders locale-specific
@@ -16,10 +17,10 @@ contains routes and translation pairs.
 Run `bash scripts/check_blog.sh` to validate content metadata and translations.
 For local preview, run `python3 -m http.server 8765 --directory site`.
 
-This recovery snapshot preserves existing page content and design. The first
-PR commit adds the recovered baseline under `blog/`; the second adds the article
-and its UI. Compare the snapshot against the intended publishing source before
-deploying; it is not claimed to match a particular deployment commit.
+Existing live page content and design are preserved byte for byte. Only the two
+new articles load the new UI. Metadata, feeds, search indexes and sitemap include
+the new entries alongside the existing production entries. Production baseline
+checks prevent replacing current articles with the stale initial recovery.
 
 The RAG/CAG/KAG pages keep their supplied HTML bodies and chart CSS verbatim.
 Their body is static HTML; the `body: []` metadata field is intentionally empty

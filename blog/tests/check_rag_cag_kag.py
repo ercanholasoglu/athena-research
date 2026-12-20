@@ -3,7 +3,6 @@ from pathlib import Path
 import hashlib
 import json
 import re
-import subprocess
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -59,16 +58,16 @@ for lang in ('tr', 'en'):
     assert len(matches) == 1
     assert {link.get('hreflang') for link in matches[0].findall('x:link', ns)} == {'tr', 'en'}
 
-# The first PR commit contains only the recovered site; compare against it.
-repo = ROOT.parent
-base = subprocess.check_output(['git', 'log', '--diff-filter=A', '--format=%H', '--', 'blog/site/data/content.json'], cwd=repo, text=True).splitlines()[-1]
-baseline = json.loads(subprocess.check_output(['git', 'show', f'{base}:blog/site/data/content.json'], cwd=repo))['entries']
-assert [e for e in entries if e['slug'] != 'rag-cag-kag'] == baseline
-baseline_paths = subprocess.check_output(['git', 'ls-tree', '-r', '--name-only', base, 'blog/site'], cwd=repo, text=True).splitlines()
-for path in baseline_paths:
-    if path in ('blog/site/data/content.json', 'blog/site/rss.xml', 'blog/site/sitemap.xml'):
+# Compare against the captured live site, not the stale recovered local copy.
+baseline = json.loads((ROOT / 'tests/production-baseline.json').read_text())
+old_entries = [e for e in entries if e['slug'] != 'rag-cag-kag']
+assert hashlib.sha256(json.dumps(old_entries, ensure_ascii=False, sort_keys=True).encode()).hexdigest() == baseline['entries_sha256']
+for path, digest in baseline['files'].items():
+    if path in ('data/content.json', 'rss.xml', 'sitemap.xml'):
         continue
-    original = subprocess.check_output(['git', 'show', f'{base}:{path}'], cwd=repo)
-    assert (repo / path).read_bytes() == original, f'Existing page or asset changed: {path}'
+    assert hashlib.sha256((SITE / path).read_bytes()).hexdigest() == digest, f'Live page or asset changed: {path}'
+rss_guids = {item.findtext('guid') for item in ET.parse(SITE / 'rss.xml').getroot().findall('channel/item')}
+assert set(baseline['rss_guids']) <= rss_guids
+assert set(baseline['sitemap_locs']) <= {node.findtext('s:loc', namespaces=ns) for node in nodes}
 assert not (ROOT / '_incoming').exists()
-print('RAG/CAG/KAG CHECK OK: exact bodies/CSS, links, dates, locale feeds, sitemap, existing content')
+print('RAG/CAG/KAG CHECK OK: exact sources, locale feeds/search, sitemap, all live pages/assets/entries preserved')

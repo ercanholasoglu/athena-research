@@ -78,4 +78,15 @@ try {
     await page.close();
     console.log(`PASS ${lang} home and writing lists: locale isolation`);
   }
+  // Existing production articles, especially the newer Council post, must still render.
+  const entries = JSON.parse(await readFile('site/data/content.json', 'utf8')).entries;
+  const page = await browser.newPage();
+  for (const entry of entries.filter(e => e.type === 'article' && e.status === 'published' && e.slug !== 'rag-cag-kag')) {
+    await page.goto(`${base}/${entry.locale}/writing/${entry.slug}/`);
+    await page.waitForFunction(() => document.querySelector('[data-detail-body]')?.children.length > 0);
+    assert.equal(await page.locator('[data-detail-title]').textContent(), entry.title);
+    assert.equal(await page.locator('body.data-error').count(), 0);
+  }
+  await page.close();
+  console.log('PASS existing live articles: titles and bodies render, including Council Ablation');
 } finally { await browser.close(); }

@@ -19,24 +19,6 @@ window.LOS_INDEX = [
     "s": "From Shannon's game-tree estimate to AlphaZero: the ideas that shaped modern chess engines. chess engine history search"
   },
   {
-    "t": "How Decision Trees Partition Data",
-    "u": "/en/writing/how-decision-trees-partition-data/",
-    "k": "Writing",
-    "s": "A source-preserving introduction to roots, internal nodes, leaves and recursive binary splits. machine-learning decision-trees"
-  },
-  {
-    "t": "Loss Functions and Output Units",
-    "u": "/en/writing/loss-functions-and-output-units/",
-    "k": "Writing",
-    "s": "A source-preserving account of likelihood, conditional statistics, and linear and sigmoid output units. deep-learning mlp"
-  },
-  {
-    "t": "Understanding the Transformer",
-    "u": "/en/writing/understanding-the-transformer/",
-    "k": "Writing",
-    "s": "A source-preserving path from attention to the encoder-decoder Transformer architecture. llm transformer attention"
-  },
-  {
     "t": "We Improved a Typed Decision Model 2.6× — On Unseen Datasets, the Advantage Didn't Hold",
     "u": "/en/writing/jev-bounded-decisions/",
     "k": "Writing",
@@ -53,5 +35,11 @@ window.LOS_INDEX = [
     "u": "/en/writing/semantic-context-dataset-understanding/",
     "k": "Writing",
     "s": "Five levels of semantic context, the same trapped datasets, the same local 7B model. A data dictionary and business rules made a leak-free pipeline more likely on unseen datasets; an extra verification stage did not, and no condition noticed what the dictionary left out. Stronger hosted models recovered much of the meaning from column names; with anonymized columns, the dictionary still decided. semantics leakage feature-engineering automl"
+  },
+  {
+    "t": "When Six Councils Don't Beat One Model: A Council Ablation for Bounded AI Decisions",
+    "u": "/en/writing/council-ablation-bounded-decisions/",
+    "k": "Writing",
+    "s": "A pre-registered test of six model-council designs on 71 held-out ML-governance questions. The best single model answered 70 of 71 correctly; two councils tied it, four scored 69, none won, and every council cost more than the cheapest equally accurate single model. A ceiling result, scoped to this benchmark. council ensembles evaluation governance"
   }
 ];

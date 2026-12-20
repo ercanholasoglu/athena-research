@@ -63,7 +63,7 @@
       },
       "legacyPath": "/tr/blog/atropos-giris/",
       "source": "blog/1/tr/Intro.pages",
-      "title": "Bir Satranç Motoru Aslında Ne Yapar?",
+      "title": "What a Chess Engine Actually Does",
       "description": "Bir satranç motorunun ağacı nasıl daralttığına, pozisyonları nasıl modellediğine ve aramayı nasıl seçtiğine dair ilk yazı.",
       "project": "atropos",
       "tags": [
@@ -129,9 +129,9 @@
         {
           "type": "table",
           "headers": [
-            "Derinlik d",
-            "Budamasız durum sayısı b<sup>d</sup>",
-            "İdeal budamalı durum sayısı b<sup>d/2</sup>"
+            "Depth d",
+            "Unpruned positions b<sup>d</sup>",
+            "Ideal pruned positions b<sup>d/2</sup>"
           ],
           "rows": [
             [
@@ -513,706 +513,6 @@
         {
           "type": "paragraph",
           "text": "Atropos is an open-source UCI chess engine. This project area collects writing related to the engine's search, evaluation and architectural decisions."
-        }
-      ]
-    },
-    {
-      "id": "athena",
-      "type": "project",
-      "locale": "tr",
-      "slug": "athena",
-      "translation": {
-        "locale": "en",
-        "slug": "athena"
-      },
-      "title": "Athena",
-      "description": "Geliştirdiğimiz AutoML sistemi.",
-      "project": null,
-      "tags": [
-        "automl",
-        "decision-models"
-      ],
-      "status": "active",
-      "featured": true,
-      "date": null,
-      "dateLabel": "",
-      "reading_time": null,
-      "body": [
-        {
-          "type": "paragraph",
-          "text": "Athena, geliştirdiğimiz AutoML sistemidir. Bu proje alanı, sistemin kararları, değerlendirmeleri ve deneyleriyle ilgili yazıları bir arada tutar."
-        }
-      ]
-    },
-    {
-      "id": "athena",
-      "type": "project",
-      "locale": "en",
-      "slug": "athena",
-      "translation": {
-        "locale": "tr",
-        "slug": "athena"
-      },
-      "title": "Athena",
-      "description": "The AutoML system we build.",
-      "project": null,
-      "tags": [
-        "automl",
-        "decision-models"
-      ],
-      "status": "active",
-      "featured": true,
-      "date": null,
-      "dateLabel": "",
-      "reading_time": null,
-      "body": [
-        {
-          "type": "paragraph",
-          "text": "Athena is the AutoML system we build. This project area collects writing about its decisions, evaluations and experiments."
-        }
-      ]
-    },
-    {
-      "id": "T-01",
-      "type": "article",
-      "locale": "en",
-      "slug": "how-decision-trees-partition-data",
-      "translation": {
-        "locale": "tr",
-        "slug": "karar-agaclari-veriyi-nasil-boler"
-      },
-      "source": "Tree Based Models.pdf",
-      "title": "How Decision Trees Partition Data",
-      "description": "A source-preserving introduction to roots, internal nodes, leaves and recursive binary splits.",
-      "project": "tree-based-models",
-      "tags": [
-        "machine-learning",
-        "decision-trees"
-      ],
-      "status": "published",
-      "featured": false,
-      "date": "2026-09-27",
-      "dateLabel": "September 27, 2026",
-      "reading_time": "4 min",
-      "provenance": {
-        "candidateId": "T-01",
-        "sourceDocument": "Tree Based Models.pdf",
-        "sourcePages": [
-          3,
-          4
-        ],
-        "sha256": "6a5ae75fa5419865302f7a397b85e7140713a59bd5fe9489e104b95a5edcd174",
-        "assetDecision": "NO_VISUAL — source visuals remain in the PDF; no separate source asset was verified or extracted.",
-        "changeLog": "site/data/editorial-change-log.json"
-      },
-      "body": [
-        {
-          "type": "paragraph",
-          "text": "Decision trees are one of the algorithms which use in supervised learning problems. They occurs from nested if else conditions. The algorithm learns from input features and their attributes. From root node until leaf node, the algorithm use binary split method and makes predictions.",
-          "sourcePage": "3"
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "The basic shape",
-          "sourcePage": "3"
-        },
-        {
-          "type": "list",
-          "sourcePage": "3",
-          "items": [
-            "<strong>Root Node:</strong> Learning process starts from here. Its depth is 0.",
-            "<strong>Internal Node:</strong> These are children of root nodes. They are occurs with binary split and they decide with also binary split.",
-            "<strong>Leaf Node:</strong> We can describe leaf nodes as the final steps of decision trees. These includes a probabilistic value or a numerical output."
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Decision trees involve stratifying or partitioning the prediction space into a series of simple partitions. For making prediction for a specific observation; decision trees usually use the mode or median value where represent area of the value.",
-          "sourcePage": "3"
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Recursive binary split",
-          "sourcePage": "3-4"
-        },
-        {
-          "type": "paragraph",
-          "text": "Tree based models divide into feature space to a series of rectangles and fit every each of them as a simple model. Firstly the space divide into 2 section and the response to models for the mean of Y. For obtain the best fit; feature and split point are selected. Than one or two of these regions are re-selected into 2 pieces. This process remains until a stopping rule.",
-          "sourcePage": "3"
-        },
-        {
-          "type": "math",
-          "latex": "f(x) = \\sum_{m=1}^{M} c_m I(x \\in R_m)",
-          "sourcePage": "4"
-        },
-        {
-          "type": "paragraph",
-          "text": "All of the dataset is present to the root node. In every junction; the observations which provides the conditions assign to left, others assign to right. The terminal nodes of trees corresponds R1, R2, . . . R5. One of the most important attributes of recursive binary split is interpretability.",
-          "sourcePage": "3-4"
-        },
-        {
-          "type": "sourceContext",
-          "sourcePage": "3-4",
-          "text": "Scope and source context: this article preserves the source definition and partitioning explanation. The source’s comparisons with linear algorithms and later ensemble methods are not expanded here."
-        }
-      ]
-    },
-    {
-      "id": "T-01",
-      "type": "article",
-      "locale": "tr",
-      "slug": "karar-agaclari-veriyi-nasil-boler",
-      "translation": {
-        "locale": "en",
-        "slug": "how-decision-trees-partition-data"
-      },
-      "source": "Tree Based Models.pdf",
-      "title": "Karar Ağaçları Veriyi Nasıl Böler?",
-      "description": "Kök, iç düğüm, yaprak ve özyinelemeli ikili bölmeyi koruyan kaynak temelli bir giriş.",
-      "project": "tree-based-models",
-      "tags": [
-        "machine-learning",
-        "decision-trees"
-      ],
-      "status": "published",
-      "featured": false,
-      "date": "2026-09-27",
-      "dateLabel": "27 Eylül 2026",
-      "reading_time": "4 dk",
-      "provenance": {
-        "candidateId": "T-01",
-        "sourceDocument": "Tree Based Models.pdf",
-        "sourcePages": [
-          3,
-          4
-        ],
-        "sha256": "6a5ae75fa5419865302f7a397b85e7140713a59bd5fe9489e104b95a5edcd174",
-        "assetDecision": "NO_VISUAL — source visuals remain in the PDF; no separate source asset was verified or extracted.",
-        "changeLog": "site/data/editorial-change-log.json"
-      },
-      "body": [
-        {
-          "type": "paragraph",
-          "text": "Karar ağaçları, denetimli öğrenme problemlerinde kullanılan algoritmalardan biridir. İç içe if else koşullarından oluşurlar. Algoritma girdi özelliklerinden ve bunların niteliklerinden öğrenir. Kök düğümden yaprak düğüme kadar ikili bölme yöntemini kullanır ve tahminler üretir.",
-          "sourcePage": "3"
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Temel yapı",
-          "sourcePage": "3"
-        },
-        {
-          "type": "list",
-          "sourcePage": "3",
-          "items": [
-            "<strong>Kök düğüm:</strong> Öğrenme süreci buradan başlar. Derinliği 0’dır.",
-            "<strong>İç düğüm:</strong> Bunlar kök düğümlerin çocuklarıdır. İkili bölme ile oluşur ve yine ikili bölmeyle karar verirler.",
-            "<strong>Yaprak düğüm:</strong> Yaprak düğümleri karar ağaçlarının son adımları olarak tanımlayabiliriz. Olasılıksal bir değer veya sayısal çıktı içerirler."
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Karar ağaçları, tahmin uzayını bir dizi basit parçaya katmanlara ayırır veya böler. Belirli bir gözlem için tahmin yaparken karar ağaçları genellikle değerin bulunduğu alanı temsil eden mod veya medyan değeri kullanır.",
-          "sourcePage": "3"
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Özyinelemeli ikili bölme",
-          "sourcePage": "3-4"
-        },
-        {
-          "type": "paragraph",
-          "text": "Ağaç tabanlı modeller özellik uzayını bir dizi dikdörtgene böler ve her birini basit bir model olarak uyarlar. Önce uzay iki bölüme ayrılır ve yanıt, Y’nin ortalaması için modellenir. En iyi uyumu elde etmek için özellik ve bölme noktası seçilir. Ardından bu bölgelerin biri veya ikisi yeniden iki parçaya ayrılır. Bu süreç bir durdurma kuralına kadar sürer.",
-          "sourcePage": "3"
-        },
-        {
-          "type": "math",
-          "latex": "f(x) = \\sum_{m=1}^{M} c_m I(x \\in R_m)",
-          "sourcePage": "4"
-        },
-        {
-          "type": "paragraph",
-          "text": "Veri kümesinin tamamı kök düğümde bulunur. Her birleşimde koşulları sağlayan gözlemler sola, diğerleri sağa atanır. Ağaçların uç düğümleri R1, R2, . . . R5’e karşılık gelir. Özyinelemeli ikili bölmenin en önemli niteliklerinden biri yorumlanabilirliktir.",
-          "sourcePage": "3-4"
-        },
-        {
-          "type": "sourceContext",
-          "sourcePage": "3-4",
-          "text": "Kapsam ve kaynak bağlamı: Bu yazı kaynak tanımı ve bölümleme açıklamasını korur. Kaynağın lineer algoritmalarla karşılaştırmaları ve daha sonraki ensemble yöntemleri burada genişletilmez."
-        }
-      ]
-    },
-    {
-      "id": "M-04",
-      "type": "article",
-      "locale": "en",
-      "slug": "loss-functions-and-output-units",
-      "translation": {
-        "locale": "tr",
-        "slug": "kayip-fonksiyonlari-ve-cikti-birimleri"
-      },
-      "source": "MLP.pdf",
-      "title": "Loss Functions and Output Units",
-      "description": "A source-preserving account of likelihood, conditional statistics, and linear and sigmoid output units.",
-      "project": "mlp",
-      "tags": [
-        "deep-learning",
-        "mlp"
-      ],
-      "status": "published",
-      "featured": false,
-      "date": "2026-09-27",
-      "dateLabel": "September 27, 2026",
-      "reading_time": "7 min",
-      "provenance": {
-        "candidateId": "M-04",
-        "sourceDocument": "MLP.pdf",
-        "sourcePages": [
-          12,
-          13,
-          14,
-          15
-        ],
-        "sha256": "49ccab703abf27b3e7c84ecba36827216bd3d06926ea809d86d25d5927925e35",
-        "assetDecision": "NO_VISUAL — source visuals remain in the PDF; no separate source asset was verified or extracted.",
-        "changeLog": "site/data/editorial-change-log.json"
-      },
-      "body": [
-        {
-          "type": "paragraph",
-          "text": "Determining cost function also important case for architecture of MLP’s. Generally our parametric model determines a p(y | x; θ) distribution and generally implements maximum likelihood above this distribution. This situation provides this; cross entropy between training data and predictions of model can be used for cost function.",
-          "sourcePage": "13"
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Learning conditional distributions with maximum likelihood",
-          "sourcePage": "13"
-        },
-        {
-          "type": "paragraph",
-          "text": "Most of the using algorithms for Neural Networks makes training process with using maximum likelihood. This means cost function is neg-log likelihood and at the same time cross entropy also using between training data and model distribution.",
-          "sourcePage": "13"
-        },
-        {
-          "type": "math",
-          "latex": "J(\\theta) = -\\mathbb{E}_{x,y\\sim p_{data}} \\log p_{model}(y\\mid x)",
-          "sourcePage": "13"
-        },
-        {
-          "type": "paragraph",
-          "text": "For example, if pmodel(y | x) = N(y; f(x; θ), I), we can restate the mean squared error cost up to a scale of 1/2 and not dependent on θ.",
-          "sourcePage": "13"
-        },
-        {
-          "type": "math",
-          "latex": "J(\\theta) = \\frac{1}{2}\\mathbb{E}_{x,y\\sim p_{data}} \\lVert y-f(x;\\theta)\\rVert^2 + const",
-          "sourcePage": "13"
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Conditional statistics and output units",
-          "sourcePage": "13-14"
-        },
-        {
-          "type": "paragraph",
-          "text": "Instead of learning whole possible p(y | x; θ) probability distributions; generally we choose when x given learning y conditional statistic. Different cost functions produce different results. Mean squared error cost function gives the function that predicts the average value for each x value. Mean Absolute Error gives the predictor function for the median of y.",
-          "sourcePage": "13-14"
-        },
-        {
-          "type": "paragraph",
-          "text": "Choosing output unit and cost function is highly related. The purpose of the output layer will be to apply the changes on hidden features and complete the hidden task that the network has to do.",
-          "sourcePage": "14"
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Linear and sigmoid units",
-          "sourcePage": "14-15"
-        },
-        {
-          "type": "paragraph",
-          "text": "When h feature given, a linear output unit layer creates a ŷ = W⊤h + b vector. Linear output layers usually use for produce mean of Gaussian Distribution. With this equation maximizing the log-likelihood equals with minimizing mean squared error.",
-          "sourcePage": "14"
-        },
-        {
-          "type": "math",
-          "latex": "\\hat y = W^\\top h+b",
-          "sourcePage": "14"
-        },
-        {
-          "type": "paragraph",
-          "text": "Sigmoid output units firstly use a linear layer for calculating z = w⊤h + b, then uses sigmoid function for transforming that value to a probability value. The z variable that describes such a distribution over binary variables is called a logit.",
-          "sourcePage": "15"
-        },
-        {
-          "type": "math",
-          "latex": "\\hat y = \\sigma(w^\\top h+b)",
-          "sourcePage": "15"
-        },
-        {
-          "type": "sourceContext",
-          "sourcePage": "12-15",
-          "text": "Scope and source context: this article retains the source’s loss/output-unit path. Regularization and hidden-unit material is kept in the source’s later sections and is not added here."
-        }
-      ]
-    },
-    {
-      "id": "M-04",
-      "type": "article",
-      "locale": "tr",
-      "slug": "kayip-fonksiyonlari-ve-cikti-birimleri",
-      "translation": {
-        "locale": "en",
-        "slug": "loss-functions-and-output-units"
-      },
-      "source": "MLP.pdf",
-      "title": "Kayıp Fonksiyonları ve Çıktı Birimleri",
-      "description": "Likelihood, koşullu istatistikler, lineer ve sigmoid çıktı birimlerini koruyan kaynak temelli bir anlatım.",
-      "project": "mlp",
-      "tags": [
-        "deep-learning",
-        "mlp"
-      ],
-      "status": "published",
-      "featured": false,
-      "date": "2026-09-27",
-      "dateLabel": "27 Eylül 2026",
-      "reading_time": "7 dk",
-      "provenance": {
-        "candidateId": "M-04",
-        "sourceDocument": "MLP.pdf",
-        "sourcePages": [
-          12,
-          13,
-          14,
-          15
-        ],
-        "sha256": "49ccab703abf27b3e7c84ecba36827216bd3d06926ea809d86d25d5927925e35",
-        "assetDecision": "NO_VISUAL — source visuals remain in the PDF; no separate source asset was verified or extracted.",
-        "changeLog": "site/data/editorial-change-log.json"
-      },
-      "body": [
-        {
-          "type": "paragraph",
-          "text": "Kayıp fonksiyonunu belirlemek MLP mimarisi için de önemli bir durumdur. Parametrik modelimiz genel olarak p(y | x; θ) dağılımını belirler ve bu dağılım üzerinde maximum likelihood uygular. Bu durum, eğitim verisi ile model tahminleri arasındaki cross entropy’nin kayıp fonksiyonu olarak kullanılabilmesini sağlar.",
-          "sourcePage": "13"
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Maximum likelihood ile koşullu dağılımları öğrenmek",
-          "sourcePage": "13"
-        },
-        {
-          "type": "paragraph",
-          "text": "Neural Networks için kullanılan algoritmaların çoğu eğitim sürecini maximum likelihood ile yürütür. Bu, maliyet fonksiyonunun negative log-likelihood olduğu ve eğitim verisi ile model dağılımı arasında cross entropy kullanıldığı anlamına gelir.",
-          "sourcePage": "13"
-        },
-        {
-          "type": "math",
-          "latex": "J(\\theta) = -\\mathbb{E}_{x,y\\sim p_{data}} \\log p_{model}(y\\mid x)",
-          "sourcePage": "13"
-        },
-        {
-          "type": "paragraph",
-          "text": "Örneğin pmodel(y | x) = N(y; f(x; θ), I) ise, mean squared error maliyetini 1/2 ölçeğine kadar ve θ’dan bağımsız biçimde yeniden ifade edebiliriz.",
-          "sourcePage": "13"
-        },
-        {
-          "type": "math",
-          "latex": "J(\\theta) = \\frac{1}{2}\\mathbb{E}_{x,y\\sim p_{data}} \\lVert y-f(x;\\theta)\\rVert^2 + const",
-          "sourcePage": "13"
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Koşullu istatistikler ve çıktı birimleri",
-          "sourcePage": "13-14"
-        },
-        {
-          "type": "paragraph",
-          "text": "Olası p(y | x; θ) olasılık dağılımlarının tamamını öğrenmek yerine, x verildiğinde genellikle y’nin koşullu istatistiğini öğrenmeyi seçeriz. Farklı maliyet fonksiyonları farklı sonuçlar üretir. Mean squared error, her x değeri için y’nin ortalama değerini tahmin eden fonksiyonu verir. Mean Absolute Error ise y’nin medyanını veren tahminci fonksiyonu verir.",
-          "sourcePage": "13-14"
-        },
-        {
-          "type": "paragraph",
-          "text": "Çıktı birimini ve maliyet fonksiyonunu seçmek yüksek derecede ilişkilidir. Çıktı katmanının amacı, gizli özellikler üzerinde değişiklikleri uygulamak ve ağın yapması gereken gizli görevi tamamlamaktır.",
-          "sourcePage": "14"
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Lineer ve sigmoid birimler",
-          "sourcePage": "14-15"
-        },
-        {
-          "type": "paragraph",
-          "text": "h özelliği verildiğinde lineer bir çıktı birimi katmanı ŷ = W⊤h + b vektörünü üretir. Lineer çıktı katmanları genellikle Gaussian Distribution’ın ortalamasını üretmek için kullanılır. Bu denklemde log-likelihood’u maksimize etmek mean squared error’ı minimize etmeye eşittir.",
-          "sourcePage": "14"
-        },
-        {
-          "type": "math",
-          "latex": "\\hat y = W^\\top h+b",
-          "sourcePage": "14"
-        },
-        {
-          "type": "paragraph",
-          "text": "Sigmoid çıktı birimleri önce z = w⊤h + b’yi hesaplamak için lineer bir katman kullanır, ardından bu değeri bir olasılık değerine dönüştürmek için sigmoid fonksiyonunu kullanır. İkili değişkenler üzerindeki bu dağılımı açıklayan z değişkenine logit denir.",
-          "sourcePage": "15"
-        },
-        {
-          "type": "math",
-          "latex": "\\hat y = \\sigma(w^\\top h+b)",
-          "sourcePage": "15"
-        },
-        {
-          "type": "sourceContext",
-          "sourcePage": "12-15",
-          "text": "Kapsam ve kaynak bağlamı: Bu yazı kaynağın loss/output-unit yolunu korur. Regularization ve hidden-unit malzemesi kaynağın sonraki bölümlerindedir ve buraya eklenmez."
-        }
-      ]
-    },
-    {
-      "id": "L-02",
-      "type": "article",
-      "locale": "en",
-      "slug": "understanding-the-transformer",
-      "translation": {
-        "locale": "tr",
-        "slug": "transformer-i-anlamak"
-      },
-      "source": "LLMs.pdf",
-      "title": "Understanding the Transformer",
-      "description": "A source-preserving path from attention to the encoder-decoder Transformer architecture.",
-      "project": "llm",
-      "tags": [
-        "llm",
-        "transformer",
-        "attention"
-      ],
-      "status": "published",
-      "featured": false,
-      "date": "2026-09-27",
-      "dateLabel": "September 27, 2026",
-      "reading_time": "9 min",
-      "provenance": {
-        "candidateId": "L-02",
-        "sourceDocument": "LLMs.pdf",
-        "sourcePages": [
-          5,
-          15,
-          16,
-          17,
-          18,
-          19
-        ],
-        "sha256": "d3a04a8916b95f6c601cc3ae387f666fbf882d35b3548cb61eb898da67c5c6f5",
-        "assetDecision": "NO_VISUAL — source visuals remain in the PDF; no separate source asset was verified or extracted.",
-        "changeLog": "site/data/editorial-change-log.json"
-      },
-      "body": [
-        {
-          "type": "paragraph",
-          "text": "Using a constant impression for catching whole meaning of a very long sentence is difficult. More efficient approach reads whole sentence or paragraph and translated words one by one in each time step with focusing different part of input sentence. Reason of focusing different part of input sentence is collecting required semantic details for generating next output word.",
-          "sourcePage": "5"
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Architecture of Transformers",
-          "sourcePage": "15"
-        },
-        {
-          "type": "paragraph",
-          "text": "Until Attention is All You Need article have published and Transformer architecture became popular; most neural sequence transduction model was using encoder-decoder structure. Here encoder was equalizing (x1, x2, . . , xn) to z = (z1, z2, . . zn). Here when z given; decoder generates an output sequence (y1, y2, . . , ym) which occurred by symbols and one element at each step.",
-          "sourcePage": "15"
-        },
-        {
-          "type": "paragraph",
-          "text": "Encoder is occurred by a stack that identical layer which occurs N = 6. Each layer is also occurred by two sub-layer in it’s own. First one is multi-head self-attention mechanism and other one is position-wise fully-connected feed-forward network. For each of the two sub-layer residual connection and then layer normalization is used.",
-          "sourcePage": "15"
-        },
-        {
-          "type": "paragraph",
-          "text": "Decoders is also occurred by N = 6 identical layer, as in encoders. Unlike encoders; decoders adds multi-head attention layer as third sub-layer. This masking technique ensures that the predictions for location i depend only on known outputs at locations less than i since the output placements are shifted by one unit.",
-          "sourcePage": "16"
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Scaled dot-product attention",
-          "sourcePage": "16-17"
-        },
-        {
-          "type": "paragraph",
-          "text": "We can define the Attention function as mapping a query and a key-value pair to an output. In query concept; key, values and outputs are each of them are vectors. Output is calculated as an weighted average of values and here each weight which assigned to a value is calculated by corresponding key of the query and compatibility.",
-          "sourcePage": "16"
-        },
-        {
-          "type": "math",
-          "latex": "Attention(Q,K,V) = softmax\\left(\\frac{QK^T}{\\sqrt{d_k}}\\right)V",
-          "sourcePage": "16"
-        },
-        {
-          "type": "paragraph",
-          "text": "Multi-Head Attention provides feeding with informations which came from different representation sub-spaces. In proposed article researchers of Transformers used h = 8 parallel attention layers or heads. Both each of them dk = dv = dmodel / h = 64 was used.",
-          "sourcePage": "17"
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Feed-forward networks and position",
-          "sourcePage": "18"
-        },
-        {
-          "type": "math",
-          "latex": "FFN(x) = max(0,xW_1+b_1)W_2+b_2",
-          "sourcePage": "18"
-        },
-        {
-          "type": "paragraph",
-          "text": "Positional encoding is added to bottom parts of input embedding of Encoder and Decoder stacks. There are two different positional encoding types: learned and fixed. Researchers have used functions which are different frequency and based on sin and cos.",
-          "sourcePage": "18"
-        },
-        {
-          "type": "math",
-          "latex": "PE(pos,2i) = sin(pos/10000^{2i/d_{model}}), \\quad PE(pos,2i+1) = cos(pos/10000^{2i/d_{model}})",
-          "sourcePage": "18"
-        },
-        {
-          "type": "paragraph",
-          "text": "The most important inference of Attention is All You Need article is that it is the first sequence transformation model which rely on completely Attention which changes recursive layers with multi-head self attention.",
-          "sourcePage": "19"
-        },
-        {
-          "type": "sourceContext",
-          "sourcePage": "5,15-19",
-          "text": "Scope and source context: all model, benchmark, hardware and paper claims remain source-attributed. This article does not convert them into current-state claims or personal results."
-        }
-      ]
-    },
-    {
-      "id": "L-02",
-      "type": "article",
-      "locale": "tr",
-      "slug": "transformer-i-anlamak",
-      "translation": {
-        "locale": "en",
-        "slug": "understanding-the-transformer"
-      },
-      "source": "LLMs.pdf",
-      "title": "Transformer’ı Anlamak",
-      "description": "Attention’dan encoder-decoder Transformer mimarisine uzanan kaynak temelli yol.",
-      "project": "llm",
-      "tags": [
-        "llm",
-        "transformer",
-        "attention"
-      ],
-      "status": "published",
-      "featured": false,
-      "date": "2026-09-27",
-      "dateLabel": "27 Eylül 2026",
-      "reading_time": "9 dk",
-      "provenance": {
-        "candidateId": "L-02",
-        "sourceDocument": "LLMs.pdf",
-        "sourcePages": [
-          5,
-          15,
-          16,
-          17,
-          18,
-          19
-        ],
-        "sha256": "d3a04a8916b95f6c601cc3ae387f666fbf882d35b3548cb61eb898da67c5c6f5",
-        "assetDecision": "NO_VISUAL — source visuals remain in the PDF; no separate source asset was verified or extracted.",
-        "changeLog": "site/data/editorial-change-log.json"
-      },
-      "body": [
-        {
-          "type": "paragraph",
-          "text": "Çok uzun bir cümlenin bütün anlamını sabit bir izlenimle yakalamak zordur. Daha verimli yaklaşım, bütün cümleyi veya paragrafı okur ve her zaman adımında girdi cümlesinin farklı bölümüne odaklanarak kelimeleri tek tek çevirir. Girdi cümlesinin farklı bölümlerine odaklanmanın nedeni, sonraki çıktı kelimesini üretmek için gereken anlamsal ayrıntıları toplamaktır.",
-          "sourcePage": "5"
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Transformer mimarisi",
-          "sourcePage": "15"
-        },
-        {
-          "type": "paragraph",
-          "text": "Attention is All You Need makalesi yayımlanıp Transformer mimarisi popülerleşene kadar, çoğu neural sequence transduction model encoder-decoder yapısını kullanıyordu. Burada encoder (x1, x2, . . , xn) ifadesini z = (z1, z2, . . zn) ifadesine eşitliyordu. z verildiğinde decoder, sembollerden oluşan ve her adımda bir öğe üretilen (y1, y2, . . , ym) çıktı dizisini üretir.",
-          "sourcePage": "15"
-        },
-        {
-          "type": "paragraph",
-          "text": "Encoder, N = 6 özdeş katmandan oluşan bir yığındır. Her katman kendi içinde iki alt katmandan oluşur. İlki multi-head self-attention mechanism, diğeri position-wise fully-connected feed-forward network’tür. İki alt katmanın her biri için residual connection ve ardından layer normalization kullanılır.",
-          "sourcePage": "15"
-        },
-        {
-          "type": "paragraph",
-          "text": "Decoder’lar da encoder’larda olduğu gibi N = 6 özdeş katmandan oluşur. Encoder’lardan farklı olarak decoder’lar üçüncü alt katman olarak multi-head attention layer ekler. Bu masking tekniği, i konumu için tahminlerin yalnızca i’den küçük konumlardaki bilinen çıktılara bağlı olmasını sağlar.",
-          "sourcePage": "16"
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Scaled dot-product attention",
-          "sourcePage": "16-17"
-        },
-        {
-          "type": "paragraph",
-          "text": "Attention fonksiyonu, bir query ve key-value çiftini çıktıya eşleyen bir fonksiyon olarak tanımlanabilir. Query, key, value ve output kavramlarının her biri vektördür. Çıktı, value’ların ağırlıklı ortalaması olarak hesaplanır; her value’ya atanan ağırlık ilgili key’in query ile uyumluluğu üzerinden hesaplanır.",
-          "sourcePage": "16"
-        },
-        {
-          "type": "math",
-          "latex": "Attention(Q,K,V) = softmax\\left(\\frac{QK^T}{\\sqrt{d_k}}\\right)V",
-          "sourcePage": "16"
-        },
-        {
-          "type": "paragraph",
-          "text": "Multi-Head Attention, farklı representation sub-space’lerden gelen bilgilerle beslenmeyi sağlar. Önerilen Transformer makalesinde araştırmacılar h = 8 paralel attention layer veya head kullandılar. Her biri için dk = dv = dmodel / h = 64 kullanıldı.",
-          "sourcePage": "17"
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Feed-forward network’ler ve konum",
-          "sourcePage": "18"
-        },
-        {
-          "type": "math",
-          "latex": "FFN(x) = max(0,xW_1+b_1)W_2+b_2",
-          "sourcePage": "18"
-        },
-        {
-          "type": "paragraph",
-          "text": "Positional encoding, Encoder ve Decoder stack’lerinin input embedding’lerinin alt kısımlarına eklenir. İki farklı positional encoding türü vardır: learned ve fixed. Araştırmacılar farklı frekanslı ve sin/cos tabanlı fonksiyonlar kullandılar.",
-          "sourcePage": "18"
-        },
-        {
-          "type": "math",
-          "latex": "PE(pos,2i) = sin(pos/10000^{2i/d_{model}}), \\quad PE(pos,2i+1) = cos(pos/10000^{2i/d_{model}})",
-          "sourcePage": "18"
-        },
-        {
-          "type": "paragraph",
-          "text": "Attention is All You Need makalesinin en önemli çıkarımı, recurrent layer’ları multi-head self attention ile değiştiren, tamamen Attention’a dayalı ilk sequence transformation modeli olmasıdır.",
-          "sourcePage": "19"
-        },
-        {
-          "type": "sourceContext",
-          "sourcePage": "5,15-19",
-          "text": "Kapsam ve kaynak bağlamı: Model, benchmark, donanım ve paper iddialarının tamamı kaynağa atfedilmiş olarak kalır. Bu yazı bunları güncel durum iddialarına veya kişisel sonuçlara dönüştürmez."
         }
       ]
     },
@@ -5061,6 +4361,814 @@
         {
           "type": "paragraph",
           "text": "Semantik bağlam bu sistemin kararlarını değiştirdi ve değişiklik, en önemli olduğu yerde doğru yöndeydi: yayına alınacak modele daha az sızıntı ulaştı. Ama işe yarayan kısım ucuz olan kısımdı. Sözlük ve iş kuralları yardımcı oldu. Sistemin kendi anlayışını kontrol etmesi için eklenen fazladan bir aşama olmadı; ve sistemde hiçbir şey, kendisine verilen bağlamın eksik ya da sessizce yanlış olduğunu fark etmedi. Bir tasarım dersi varsa o da şu: anlam istatistiği sınırlamalı, çünkü onunla yarışa bırakılırsa sızıntı her seferinde kazanır. Daha güçlü, barındırılan modellerdeki replikasyon bu dersi emekliye ayırmadı, yerini değiştirdi: yetenekli modeller anlamı iyi kolon adlarından okuyor, ama adlar hiçbir şey söylemediğinde neyin engelleneceğine yine dokümantasyon karar veriyor."
+        }
+      ]
+    },
+    {
+      "id": "C-01",
+      "type": "article",
+      "locale": "en",
+      "slug": "council-ablation-bounded-decisions",
+      "translation": {
+        "locale": "tr",
+        "slug": "council-ablasyonu-sinirli-kararlar"
+      },
+      "source": "blog/7/en/council-ablation-en.md",
+      "title": "When Six Councils Don't Beat One Model: A Council Ablation for Bounded AI Decisions",
+      "description": "A pre-registered test of six model-council designs on 71 held-out ML-governance questions. The best single model answered 70 of 71 correctly; two councils tied it, four scored 69, none won, and every council cost more than the cheapest equally accurate single model. A ceiling result, scoped to this benchmark.",
+      "project": "athena",
+      "tags": [
+        "council",
+        "ensembles",
+        "evaluation",
+        "governance"
+      ],
+      "status": "published",
+      "featured": false,
+      "date": "2026-11-15",
+      "dateLabel": "November 15, 2026",
+      "reading_time": "10 min",
+      "provenance": {
+        "candidateId": "C-01",
+        "sourceDocument": "athena-research research/council-ablation (merge commit b1115f3): https://github.com/ercanholasoglu/athena-research/tree/main/research/council-ablation",
+        "evidence": [
+          "writeups/council-ablation.en.md",
+          "writeups/council-ablation.tr.md",
+          "results/facts.json",
+          "EVIDENCE_MAP.md",
+          "evidence/council/results.json"
+        ],
+        "assetDecision": "No figures; tables only. Evidence and notebooks are linked, not copied.",
+        "changeLog": "blog/7/READINESS.md"
+      },
+      "body": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Introduction"
+        },
+        {
+          "type": "paragraph",
+          "text": "A multi-model council is an easy story to tell. Ask several models the same question, let them vote, argue or hand their answers to a judge, and the answer gets better. The story sounds like engineering common sense: more opinions, fewer mistakes."
+        },
+        {
+          "type": "paragraph",
+          "text": "Before that story was allowed anywhere near Athena's product claims, it was tested on the questions Athena actually has to answer when it governs a machine-learning pipeline. Is this column leakage, a proxy for a protected attribute, or fine? Is this near-perfect validation score credible? Which model should be chosen under a stated policy? These are bounded decisions: closed answers, a written ground truth, and a cost for being wrong."
+        },
+        {
+          "type": "paragraph",
+          "text": "The result is short. On this benchmark, no council beat the best single model. The rest of this article explains what was measured, why the result is narrower than it first looks, and what has to happen before anything more general can be said."
+        },
+        {
+          "type": "callout",
+          "title": "The result",
+          "text": "<strong>Best single model:</strong> 70 of 71 held-out cases correct.<br><strong>Two council conditions:</strong> tied it at 70/71.<br><strong>The other four:</strong> 69/71.<br><strong>Pre-registered decision:</strong> <code>REJECTED_ON_THIS_BENCHMARK</code> for all six council conditions.<br>This is a scoped negative result on a benchmark at its ceiling. It is not evidence that councils never work."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "The experiment was written down first"
+        },
+        {
+          "type": "paragraph",
+          "text": "The hypotheses, conditions, metrics and decision rules were committed before the first model call, in a <a href=\"https://github.com/ercanholasoglu/athena-research/blob/main/research/council-ablation/protocol/PREREGISTRATION.md\">pre-registration</a>. Two problems with the plan surfaced while the harness was being run. Both were recorded as <a href=\"https://github.com/ercanholasoglu/athena-research/blob/main/research/council-ablation/protocol/AMENDMENTS.md\">amendments</a> before any result was read:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Claude Haiku 5.5 and Sonnet 5.5 accept only <code>temperature = 1</code>, so the planned temperature could not be used for them.",
+            "The 300-token answer budget truncated 186 answers. Those calls were asked again with 1,024 tokens, and every call is counted once in the cost."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Three labels are used throughout. <strong>MEASURED</strong> numbers come from real provider calls, with cost as the provider reported it. <strong>ESTIMATED</strong> numbers are derived from measured ones by a stated formula. <strong>UNKNOWN</strong> means the evidence does not say. Every number in this article is listed with its source in the study's <a href=\"https://github.com/ercanholasoglu/athena-research/blob/main/research/council-ablation/EVIDENCE_MAP.md\">evidence map</a>."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "The benchmark"
+        },
+        {
+          "type": "paragraph",
+          "text": "The case set has 110 closed-answer cases in nine families: feature screening, target interpretation, policy conflict, validation interpretation, model selection, XAI interpretation, missing sources, feature-engineering suggestions and high-consequence decisions. Ground truth comes from public dataset documentation or from a rule stated inside the case, never from a model, and no dataset rows are used."
+        },
+        {
+          "type": "paragraph",
+          "text": "Before the first call the set was split: 39 calibration cases were used to choose the baseline and the \"diverse\" council, and 71 cases were held out for evaluation. Every result below is on those 71."
+        },
+        {
+          "type": "callout",
+          "title": "The conditions",
+          "text": "<strong>A</strong>: one strong single model (<code>claude-sonnet-5-5</code>); a cheaper single model (<code>claude-haiku-5-5</code>) was measured alongside it<br><strong>B1</strong>: a same-provider council of role prompts<br><strong>B2</strong>: a same-provider council of three samples of one model<br><strong>C</strong>: a multi-provider council<br><strong>D</strong>: a council chosen on calibration for uncorrelated errors<br><strong>E</strong>: a judge that reads the three C answers and decides<br><strong>F</strong>: an adaptive router that escalates only on disagreement or high consequence<br>Members: the two Claude models, and local <code>qwen2.5:7b</code> and <code>qwen2.5:1.5b</code>."
+        },
+        {
+          "type": "paragraph",
+          "text": "The statistics are paired 95 % bootstrap intervals with 2,000 resamples on the evaluation cases. The decision rule was fixed in advance, against the strong single model: a condition is SUPPORTED only if the paired accuracy-gain interval excludes 0 and its critical miss rate is not higher, and REJECTED when the upper bound of the overall gain is below 0.02 and no pre-registered segment (ambiguous, adversarial or high-consequence) shows a supported gain."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Result"
+        },
+        {
+          "type": "paragraph",
+          "text": "The strong single model answered 70 of 71 held-out cases correctly (98.6 %). No council condition beat it."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Condition",
+            "Correct (of 71)",
+            "Δ vs single model [95 % CI]",
+            "Decision"
+          ],
+          "rows": [
+            [
+              "A single model, Sonnet",
+              "70",
+              "reference",
+              "reference"
+            ],
+            [
+              "A single model, Haiku",
+              "70",
+              "0.0 pp",
+              "cheapest equally accurate"
+            ],
+            [
+              "B1 same-provider roles",
+              "69",
+              "−1.4 pp [−4.2, 0.0]",
+              "REJECTED"
+            ],
+            [
+              "B2 same-provider sampling",
+              "69",
+              "−1.4 pp [−4.2, 0.0]",
+              "REJECTED"
+            ],
+            [
+              "C multi-provider",
+              "70",
+              "0.0 pp [0.0, 0.0]",
+              "REJECTED"
+            ],
+            [
+              "D characteristic-diverse",
+              "69",
+              "−1.4 pp [−4.2, 0.0]",
+              "REJECTED"
+            ],
+            [
+              "E judge",
+              "70",
+              "0.0 pp [0.0, 0.0]",
+              "REJECTED"
+            ],
+            [
+              "F adaptive routing",
+              "69",
+              "−1.4 pp [−4.2, 0.0]",
+              "REJECTED"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Under the pre-registered rules every council condition is <code>REJECTED_ON_THIS_BENCHMARK</code>. H0, that a council does not materially beat the best single model, is not rejected. H1, that the value of a council sits in the hard segments, is not supported. H3, that adaptive routing gives a better accuracy–cost frontier, is rejected."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Cost and latency"
+        },
+        {
+          "type": "paragraph",
+          "text": "A council is never free: it makes more calls, uses more tokens and waits for its slowest member. The question is whether it buys anything for that."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Condition",
+            "Calls / decision",
+            "Latency / decision (s)",
+            "Cost per 1,000 decisions (USD)"
+          ],
+          "rows": [
+            [
+              "A single model, Sonnet",
+              "1",
+              "2.31",
+              "1.99"
+            ],
+            [
+              "A single model, Haiku",
+              "1",
+              "1.77",
+              "0.13"
+            ],
+            [
+              "B1 roles",
+              "3",
+              "2.43",
+              "0.49"
+            ],
+            [
+              "B2 sampling",
+              "3",
+              "2.10",
+              "0.38"
+            ],
+            [
+              "C multi-provider",
+              "3",
+              "2.71",
+              "2.12"
+            ],
+            [
+              "D diverse",
+              "3",
+              "2.72",
+              "2.18"
+            ],
+            [
+              "E judge",
+              "4",
+              "5.26",
+              "4.90"
+            ],
+            [
+              "F router",
+              "3.35",
+              "3.07",
+              "2.03"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "<strong>Cost and per-call latency are MEASURED.</strong> Cost is provider-reported; the local Qwen calls cost 0.",
+            "<strong>Council latency is ESTIMATED</strong>: the slowest member plus the judge, on the assumption that members run in parallel.",
+            "<strong>The judge (E)</strong> matched the single model's accuracy at 2.5× its cost and 2.3× its latency.",
+            "<strong>The router (F)</strong> sent 36 of 71 decisions to human review, because every high-consequence case is escalated by rule.",
+            "<strong>The cheapest equally accurate configuration</strong> was a single Haiku call, at about 1/15 of the strong single model's cost per decision. Every council cost more than that and added no accuracy.",
+            "<strong>The Haiku-only councils B1 and B2</strong> were cheaper per decision than the strong single model, and less accurate.",
+            "<strong>The whole experiment</strong> cost USD 0.71 in provider-reported charges for 1,506 distinct recorded calls. An earlier internal figure of USD 1.04 counted the archived 300-token pass twice; the published total counts each call once.",
+            "<strong>UNKNOWN:</strong> latency on a production network path, prompt-cache effects, and the cost of any provider that does not report one."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Why this is a ceiling result"
+        },
+        {
+          "type": "paragraph",
+          "text": "A single model that answers 70 of 71 leaves a council at most one case to win. With that little room, the decision rule cannot tell \"a council adds no value\" from \"there was nothing left to add\". Both produce the same table."
+        },
+        {
+          "type": "paragraph",
+          "text": "The defensible reading is therefore narrow: on governance questions a frontier model already answers correctly, a council added no accuracy and cost more than the cheapest equally accurate single model. That does not mean councils never work. There is no evidence either way about the questions a frontier model gets wrong, and that is exactly where a council would have to earn its keep."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What the members' errors do show"
+        },
+        {
+          "type": "paragraph",
+          "text": "The accuracy table is flat, but the way members failed is informative."
+        },
+        {
+          "type": "list",
+          "items": [
+            "<strong>Same model family, same mistake.</strong> Sonnet and Haiku made the same single error (error correlation 1.0), so stacking them adds nothing.",
+            "<strong>A role prompt changes how a model fails.</strong> The \"conservative verifier\" role produced the only false alarms among the Claude members (rate 0.059). The \"semantic critic\" role was the only Claude member with zero critical misses.",
+            "<strong>Majority vote discarded the useful signal.</strong> On <code>feature_screening:29</code> and <code>feature_screening:34</code> the critic gave the correct answer, and both times the other two role members outvoted it.",
+            "<strong>Gain tracked shared failure, not vendor count.</strong> Across all 35 three-member councils, gain followed how often members failed on the same case (rank correlation −0.83). Its link to the number of providers was far weaker (−0.18). This is descriptive: the combinations overlap, and the only second provider was a much weaker local model."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What this does not show"
+        },
+        {
+          "type": "list",
+          "items": [
+            "It does not show that councils never work. It shows that they did not help where a single frontier model was already at 70/71.",
+            "It does not measure Athena's council endpoint. The harness called the models directly; Athena's evidence validator and tenant context were not used, so validator agreement and organisation-context use are <code>NOT_MEASURED</code>.",
+            "It does not establish anything for CoT, ToT or GoT on this case set. The CoT, ToT and GoT labels in Athena's council are post-hoc confidence aggregations over the members' answers, not model reasoning, and they are reported as SIMULATED. Reasoning topology as orchestration of model calls was measured on a different task family in an <a href=\"/en/writing/reasoning-topology-automl-decisions/\">earlier study</a>; those numbers do not transfer here.",
+            "It does not cover more than two provider families, more than one temperature, or more than one prompt family."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Limitations"
+        },
+        {
+          "type": "list",
+          "items": [
+            "<strong>Ceiling.</strong> At 70/71 for the single model, the benchmark cannot show improvement.",
+            "<strong>Providers.</strong> Only two provider families were reachable. The second, a local 7B model, scored far lower (62.0 %), so adding it mostly added errors.",
+            "<strong>Description, not inference.</strong> The 35 combinations overlap and are not independent samples.",
+            "<strong>One configuration.</strong> One temperature, forced by the provider, and one prompt family.",
+            "<strong>Authorship.</strong> The case author is also the harness author, and the single solo error (<code>feature_screening:29</code>) has a debatable reference answer."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The full list is in the study's <a href=\"https://github.com/ercanholasoglu/athena-research/blob/main/research/council-ablation/LIMITATIONS.md\">limitations</a>."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What comes next"
+        },
+        {
+          "type": "paragraph",
+          "text": "These are plans, not findings. Each is recorded as <code>RESEARCH_PLANNED</code> in the <a href=\"https://github.com/ercanholasoglu/athena-research/blob/main/research/council-ablation/METHODOLOGY.md#planned-research-research_planned\">methodology</a>, with a hypothesis, baseline, task family, metric, budget, stopping rule and production admission gate."
+        },
+        {
+          "type": "list",
+          "items": [
+            "<strong>Below the ceiling first.</strong> The next council study uses cases chosen because a frontier single model gets them wrong. It must first show at least 15 % single-model error on calibration; otherwise it stops as <code>NOT_RUN — CEILING</code>.",
+            "<strong>A protective-minority veto.</strong> A rule that escalates when a calibrated member flags a critical risk may keep the dissent that majority vote discarded. It is untested and will be pre-registered before it runs.",
+            "<strong>Diversity as a measured property.</strong> Characteristic diversity is not proven. It may matter only when members' errors are measurably uncorrelated on the target task and the strongest member is below ceiling, which needs more than one strong provider family."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Nine methods in total, including Program-of-Thought, ReAct, Reflexion and MCTS feature search, have no measured result on this case set. None of them is presented as a product capability."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What Athena does today"
+        },
+        {
+          "type": "paragraph",
+          "text": "On the default path Athena uses a single strong model, deterministic checks and its evidence validator. When something looks wrong, such as leakage or an implausible score, Athena warns and asks for review instead of deciding silently. A council is not a product claim."
+        },
+        {
+          "type": "callout",
+          "title": "Disclosure",
+          "text": "The author builds Athena. Models: <code>claude-sonnet-5-5</code> and <code>claude-haiku-5-5</code> through the Anthropic API, and <code>qwen2.5:7b</code> and <code>qwen2.5:1.5b</code> locally. The provider-reported cost of the experiment was USD 0.71; nothing was sponsored. Raw model completions are not published; each call keeps its parsed answer, confidence, latency, tokens and provider-reported cost."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Reproducibility"
+        },
+        {
+          "type": "paragraph",
+          "text": "The evidence behind this article is public in <a href=\"https://github.com/ercanholasoglu/athena-research\">athena-research</a>, a research repository separate from Athena's product code, under <a href=\"https://github.com/ercanholasoglu/athena-research/tree/main/research/council-ablation\">research/council-ablation</a> (merge commit <code>b1115f3</code>). The folder holds the <a href=\"https://github.com/ercanholasoglu/athena-research/blob/main/research/council-ablation/protocol/PREREGISTRATION.md\">pre-registration</a> and <a href=\"https://github.com/ercanholasoglu/athena-research/blob/main/research/council-ablation/protocol/AMENDMENTS.md\">amendments</a>, the parsed model answers, the judge log, the analysis harness, the <a href=\"https://github.com/ercanholasoglu/athena-research/blob/main/research/council-ablation/EVIDENCE_MAP.md\">evidence map</a>, the <a href=\"https://github.com/ercanholasoglu/athena-research/blob/main/research/council-ablation/METHODOLOGY.md\">methodology</a>, the <a href=\"https://github.com/ercanholasoglu/athena-research/blob/main/research/council-ablation/LIMITATIONS.md\">limitations</a> and <a href=\"https://github.com/ercanholasoglu/athena-research/blob/main/research/council-ablation/REPRODUCIBILITY.md\">reproduction instructions</a>. The analysis reproduces the frozen <a href=\"https://github.com/ercanholasoglu/athena-research/blob/main/research/council-ablation/evidence/council/results.json\">results file</a> exactly from the published, non-raw answers."
+        },
+        {
+          "type": "paragraph",
+          "text": "Eight <a href=\"https://github.com/ercanholasoglu/athena-research/tree/main/research/council-ablation/notebooks\">notebooks</a> re-read the frozen evidence; none makes a model, provider or network call, and all eight pass a clean-kernel Restart and Run All:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "<a href=\"https://github.com/ercanholasoglu/athena-research/blob/main/research/council-ablation/notebooks/00_protocol_and_datasets.ipynb\">00 protocol and datasets</a>",
+            "<a href=\"https://github.com/ercanholasoglu/athena-research/blob/main/research/council-ablation/notebooks/01_routing_and_jev.ipynb\">01 routing and Jev</a>",
+            "<a href=\"https://github.com/ercanholasoglu/athena-research/blob/main/research/council-ablation/notebooks/02_cot_tot_got.ipynb\">02 CoT, ToT and GoT labels</a>",
+            "<a href=\"https://github.com/ercanholasoglu/athena-research/blob/main/research/council-ablation/notebooks/03_council_judge_critic.ipynb\">03 council, judge and critic</a>",
+            "<a href=\"https://github.com/ercanholasoglu/athena-research/blob/main/research/council-ablation/notebooks/04_react_reflexion_pot.ipynb\">04 ReAct, Reflexion and Program-of-Thought status</a>",
+            "<a href=\"https://github.com/ercanholasoglu/athena-research/blob/main/research/council-ablation/notebooks/05_mcts_feature_strategy.ipynb\">05 MCTS feature strategy status</a>",
+            "<a href=\"https://github.com/ercanholasoglu/athena-research/blob/main/research/council-ablation/notebooks/06_cost_latency_calibration.ipynb\">06 cost, latency and calibration</a>",
+            "<a href=\"https://github.com/ercanholasoglu/athena-research/blob/main/research/council-ablation/notebooks/07_results_and_recommendations.ipynb\">07 results and recommendations</a>"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Related writing"
+        },
+        {
+          "type": "list",
+          "items": [
+            "<a href=\"/en/writing/jev-bounded-decisions/\">Jev: typed bounded decisions on unseen datasets</a>: the Jev A–E experiments, on a separate decision corpus.",
+            "<a href=\"/en/writing/reasoning-topology-automl-decisions/\">CoT vs ToT vs GoT: Does Reasoning Topology Actually Improve AutoML Decisions?</a>: reasoning topology on a different task family.",
+            "<a href=\"/en/writing/semantic-context-dataset-understanding/\">Does an AutoML System Actually Understand Your Dataset?</a>: the semantic context ablation."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Conclusion"
+        },
+        {
+          "type": "paragraph",
+          "text": "More models did not mean better answers here, because the single model had almost nothing left to get wrong. Two councils matched it, four fell one case short, and all of them cost more than a single cheap model that was just as accurate. The honest conclusion is not that councils fail. It is that this benchmark could not have shown them succeeding, and that the next test has to start where a frontier model is actually wrong."
+        }
+      ]
+    },
+    {
+      "id": "C-01",
+      "type": "article",
+      "locale": "tr",
+      "slug": "council-ablasyonu-sinirli-kararlar",
+      "translation": {
+        "locale": "en",
+        "slug": "council-ablation-bounded-decisions"
+      },
+      "source": "blog/7/tr/council-ablation-tr.md",
+      "title": "Altı Konsey Tek Bir Modeli Geçemediğinde: Sınırlı Yapay Zekâ Kararlarında Council Ablasyonu",
+      "description": "Altı farklı model konseyi tasarımı, ayrılmış 71 ML yönetişim sorusunda önceden kayda geçirilmiş bir testle sınandı. En iyi tek model 71 vakanın 70'ini doğru cevapladı; iki konsey ona eşit kaldı, dördü 69'da kaldı, hiçbiri kazanamadı ve her konsey aynı doğruluktaki en ucuz tek modelden pahalıya geldi. Bu benchmark'la sınırlı bir tavan sonucu.",
+      "project": "athena",
+      "tags": [
+        "council",
+        "ensembles",
+        "evaluation",
+        "governance"
+      ],
+      "status": "published",
+      "featured": false,
+      "date": "2026-11-15",
+      "dateLabel": "15 Kasım 2026",
+      "reading_time": "9 dk",
+      "provenance": {
+        "candidateId": "C-01",
+        "sourceDocument": "athena-research research/council-ablation (merge commit b1115f3): https://github.com/ercanholasoglu/athena-research/tree/main/research/council-ablation",
+        "evidence": [
+          "writeups/council-ablation.en.md",
+          "writeups/council-ablation.tr.md",
+          "results/facts.json",
+          "EVIDENCE_MAP.md",
+          "evidence/council/results.json"
+        ],
+        "assetDecision": "No figures; tables only. Evidence and notebooks are linked, not copied.",
+        "changeLog": "blog/7/READINESS.md"
+      },
+      "body": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Giriş"
+        },
+        {
+          "type": "paragraph",
+          "text": "Çok modelli bir konsey kolay anlatılan bir hikâyedir. Aynı soru birkaç modele sorulur; modeller oylar, tartışır ya da cevaplarını bir yargıca bırakır ve cevap iyileşir. Hikâye mühendislik sağduyusu gibi görünür: daha çok görüş, daha az hata."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bu hikâyenin Athena'nın ürün iddialarına yaklaşmasına izin verilmeden önce hikâye, Athena'nın bir makine öğrenmesi hattını yönetirken gerçekten cevaplaması gereken sorular üzerinde test edildi. Bu kolon sızıntı (leakage) mı, korunan bir özelliğin vekili mi, yoksa sorunsuz mu? Bu neredeyse kusursuz validation skoru inandırıcı mı? Belirli bir politikaya göre hangi model seçilmeli? Bunlar sınırlı kararlardır: kapalı cevaplar, yazılı bir doğru cevap ve yanılmanın bir bedeli vardır."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sonuç kısadır. Bu benchmark'ta hiçbir konsey en iyi tek modeli geçemedi. Yazının geri kalanı neyin ölçüldüğünü, sonucun ilk bakışta göründüğünden neden daha dar olduğunu ve daha genel bir şey söylenebilmesi için önce neyin yapılması gerektiğini anlatıyor."
+        },
+        {
+          "type": "callout",
+          "title": "Sonuç",
+          "text": "<strong>En iyi tek model:</strong> ayrılmış 71 vakanın 70'i doğru.<br><strong>İki konsey koşulu:</strong> ona eşit kaldı, 70/71.<br><strong>Diğer dördü:</strong> 69/71.<br><strong>Önceden kayda geçirilmiş karar:</strong> altı konsey koşulunun tamamı için <code>REJECTED_ON_THIS_BENCHMARK</code>.<br>Bu, tavanına dayanmış bir benchmark'ta kapsamı sınırlı bir olumsuz sonuçtur. Konseylerin hiçbir zaman işe yaramadığının kanıtı değildir."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Deney önce yazıya geçirildi"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hipotezler, koşullar, metrikler ve karar kuralları ilk model çağrısından önce bir <a href=\"https://github.com/ercanholasoglu/athena-research/blob/main/research/council-ablation/protocol/PREREGISTRATION.md\">ön kayıt</a> olarak repository'ye işlendi. Harness çalıştırılırken planda iki sorun ortaya çıktı. İkisi de herhangi bir sonuca bakılmadan önce <a href=\"https://github.com/ercanholasoglu/athena-research/blob/main/research/council-ablation/protocol/AMENDMENTS.md\">amendment</a> olarak kaydedildi:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Claude Haiku 5.5 ve Sonnet 5.5 yalnızca <code>temperature = 1</code> kabul ediyor; bu yüzden planlanan sıcaklık bu modellerde kullanılamadı.",
+            "300 token'lık cevap bütçesi 186 cevabı kesti. Bu çağrılar 1.024 token ile yeniden soruldu ve maliyette her çağrı bir kez sayıldı."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Yazı boyunca üç etiket kullanılıyor. <strong>MEASURED</strong> (ölçülen) sayılar gerçek sağlayıcı çağrılarından gelir; maliyet, sağlayıcının bildirdiği maliyettir. <strong>ESTIMATED</strong> (tahmini) sayılar, ölçülen sayılardan belirtilen bir formülle türetilir. <strong>UNKNOWN</strong> (bilinmiyor), kanıtın bir şey söylemediği anlamına gelir. Bu yazıdaki her sayı, kaynağıyla birlikte çalışmanın <a href=\"https://github.com/ercanholasoglu/athena-research/blob/main/research/council-ablation/EVIDENCE_MAP.md\">kanıt haritasında</a> listelenmiştir."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Benchmark"
+        },
+        {
+          "type": "paragraph",
+          "text": "Vaka setinde dokuz aileden 110 kapalı uçlu vaka var: feature tarama, hedef yorumu, politika çatışması, validation yorumu, model seçimi, XAI yorumu, eksik kaynak, feature-engineering önerisi ve yüksek sonuçlu kararlar. Doğru cevap kamuya açık veri seti dokümantasyonundan ya da vakanın içinde yazan bir kuraldan gelir; hiçbir zaman bir modelden gelmez ve hiçbir veri satırı kullanılmaz."
+        },
+        {
+          "type": "paragraph",
+          "text": "Set, ilk çağrıdan önce ikiye ayrıldı: 39 kalibrasyon vakası baseline'ı ve \"çeşitli\" konseyi seçmek için kullanıldı, 71 vaka değerlendirme için ayrıldı. Aşağıdaki her sonuç bu 71 vaka üzerindedir."
+        },
+        {
+          "type": "callout",
+          "title": "Koşullar",
+          "text": "<strong>A</strong>: güçlü tek bir model (<code>claude-sonnet-5-5</code>); yanında daha ucuz bir tek model (<code>claude-haiku-5-5</code>) de ölçüldü<br><strong>B1</strong>: rol prompt'larından oluşan, aynı sağlayıcıdan bir konsey<br><strong>B2</strong>: tek modelden üç örnekten oluşan, aynı sağlayıcıdan bir konsey<br><strong>C</strong>: çok sağlayıcılı bir konsey<br><strong>D</strong>: kalibrasyonda hataları ilişkisiz olsun diye seçilmiş bir konsey<br><strong>E</strong>: C'nin üç cevabını okuyup karar veren bir yargıç<br><strong>F</strong>: yalnızca anlaşmazlıkta ya da yüksek sonuçlu kararda yükselten uyarlanabilir bir yönlendirici<br>Üyeler: iki Claude modeli ile yerel <code>qwen2.5:7b</code> ve <code>qwen2.5:1.5b</code>."
+        },
+        {
+          "type": "paragraph",
+          "text": "İstatistikler, değerlendirme vakaları üzerinde 2.000 yeniden örneklemeli, eşleştirilmiş %95 bootstrap aralıklarıdır. Karar kuralı güçlü tek modele karşı önceden sabitlendi: bir koşul ancak eşleştirilmiş doğruluk kazancının aralığı 0'ı dışarıda bırakıyor ve kritik kaçırma oranı daha yüksek değilse SUPPORTED olur; genel kazancın üst sınırı 0,02'nin altındaysa ve önceden kayda geçirilmiş hiçbir segmentte (belirsiz, adversarial ya da yüksek sonuçlu) desteklenen bir kazanç yoksa REJECTED olur."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Sonuç"
+        },
+        {
+          "type": "paragraph",
+          "text": "Güçlü tek model, ayrılmış 71 vakanın 70'ini doğru cevapladı (%98,6). Hiçbir konsey koşulu onu geçemedi."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Koşul",
+            "Doğru (71 vakada)",
+            "Tek modele göre Δ [%95 GA]",
+            "Karar"
+          ],
+          "rows": [
+            [
+              "A tek model, Sonnet",
+              "70",
+              "referans",
+              "referans"
+            ],
+            [
+              "A tek model, Haiku",
+              "70",
+              "0,0 yp",
+              "aynı doğruluktaki en ucuz"
+            ],
+            [
+              "B1 aynı sağlayıcı, roller",
+              "69",
+              "−1,4 yp [−4,2, 0,0]",
+              "REJECTED"
+            ],
+            [
+              "B2 aynı sağlayıcı, örnekleme",
+              "69",
+              "−1,4 yp [−4,2, 0,0]",
+              "REJECTED"
+            ],
+            [
+              "C çok sağlayıcılı",
+              "70",
+              "0,0 yp [0,0, 0,0]",
+              "REJECTED"
+            ],
+            [
+              "D karakteristik olarak çeşitli",
+              "69",
+              "−1,4 yp [−4,2, 0,0]",
+              "REJECTED"
+            ],
+            [
+              "E yargıç",
+              "70",
+              "0,0 yp [0,0, 0,0]",
+              "REJECTED"
+            ],
+            [
+              "F uyarlanabilir yönlendirme",
+              "69",
+              "−1,4 yp [−4,2, 0,0]",
+              "REJECTED"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Önceden kayda geçirilmiş kurallara göre tüm konsey koşulları <code>REJECTED_ON_THIS_BENCHMARK</code>. H0 (bir konsey en iyi tek modeli anlamlı biçimde geçmez) reddedilmedi. H1 (konseyin değeri zor segmentlerde toplanır) desteklenmedi. H3 (uyarlanabilir yönlendirme daha iyi bir doğruluk–maliyet sınırı verir) reddedildi."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Maliyet ve gecikme"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bir konsey hiçbir zaman bedava değildir: daha çok çağrı yapar, daha çok token kullanır ve en yavaş üyesini bekler. Asıl soru, bunun karşılığında bir şey alıp almadığıdır."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Koşul",
+            "Çağrı / karar",
+            "Gecikme / karar (sn)",
+            "1.000 karar başına maliyet (USD)"
+          ],
+          "rows": [
+            [
+              "A tek model, Sonnet",
+              "1",
+              "2,31",
+              "1,99"
+            ],
+            [
+              "A tek model, Haiku",
+              "1",
+              "1,77",
+              "0,13"
+            ],
+            [
+              "B1 roller",
+              "3",
+              "2,43",
+              "0,49"
+            ],
+            [
+              "B2 örnekleme",
+              "3",
+              "2,10",
+              "0,38"
+            ],
+            [
+              "C çok sağlayıcılı",
+              "3",
+              "2,71",
+              "2,12"
+            ],
+            [
+              "D çeşitli",
+              "3",
+              "2,72",
+              "2,18"
+            ],
+            [
+              "E yargıç",
+              "4",
+              "5,26",
+              "4,90"
+            ],
+            [
+              "F yönlendirici",
+              "3,35",
+              "3,07",
+              "2,03"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "<strong>Maliyet ve çağrı başına gecikme MEASURED'dır.</strong> Maliyet sağlayıcının bildirdiği maliyettir; yerel Qwen çağrıları 0'dır.",
+            "<strong>Konsey gecikmesi ESTIMATED'dır</strong>: üyelerin paralel çalıştığı varsayımıyla en yavaş üyeye yargıç eklenerek hesaplanır.",
+            "<strong>Yargıç (E)</strong>, tek modelin doğruluğunu onun 2,5 katı maliyet ve 2,3 katı gecikmeyle yakaladı.",
+            "<strong>Yönlendirici (F)</strong>, 71 kararın 36'sını insan incelemesine gönderdi; çünkü kural gereği her yüksek sonuçlu vaka yükseltilir.",
+            "<strong>Aynı doğruluğu veren en ucuz yapılandırma</strong> tek bir Haiku çağrısıydı; karar başına maliyeti güçlü tek modelin yaklaşık 1/15'i. Her konsey bundan pahalıya geldi ve doğruluk eklemedi.",
+            "<strong>Yalnızca Haiku'dan oluşan B1 ve B2 konseyleri</strong>, güçlü tek modele göre karar başına daha ucuz, ama daha az doğruydu.",
+            "<strong>Deneyin tamamı</strong>, 1.506 farklı kayıtlı çağrı için sağlayıcının bildirdiği 0,71 USD'ye mal oldu. Daha önceki 1,04 USD'lik iç rakam, arşivlenen 300 token'lık turu iki kez saymıştı; yayımlanan toplam her çağrıyı bir kez sayar.",
+            "<strong>UNKNOWN:</strong> production ağ yolundaki gecikme, prompt önbelleği etkileri ve maliyet bildirmeyen sağlayıcıların maliyeti."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Bu neden bir tavan sonucu"
+        },
+        {
+          "type": "paragraph",
+          "text": "71 vakanın 70'ini doğru cevaplayan tek bir model, konseye kazanabileceği en fazla bir vaka bırakır. Bu kadar dar bir alanda karar kuralı \"konsey değer katmıyor\" ile \"katılacak bir şey kalmamıştı\" arasındaki farkı ayırt edemez. İkisi de aynı tabloyu üretir."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bu yüzden savunulabilir okuma dardır: öncü bir modelin zaten doğru cevapladığı yönetişim sorularında konsey doğruluk eklemedi ve aynı doğruluktaki en ucuz tek modelden pahalıya geldi. Bu, konseylerin hiçbir zaman işe yaramadığı anlamına gelmez. Öncü bir modelin yanıldığı sorular hakkında iki yönde de kanıt yoktur; konseyin değerini kanıtlaması gereken yer de tam orasıdır."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Üyelerin hataları ne gösteriyor"
+        },
+        {
+          "type": "paragraph",
+          "text": "Doğruluk tablosu düz, ama üyelerin hata yapma biçimi bilgi veriyor."
+        },
+        {
+          "type": "list",
+          "items": [
+            "<strong>Aynı model ailesi, aynı hata.</strong> Sonnet ve Haiku aynı tek hatayı yaptı (hata korelasyonu 1,0); ikisini üst üste koymak hiçbir şey kazandırmaz.",
+            "<strong>Rol prompt'u modelin hata biçimini değiştirir.</strong> \"Temkinli doğrulayıcı\" rolü, Claude üyeleri arasındaki tek yanlış alarmları üretti (oran 0,059). \"Semantik eleştirmen\" rolü, kritik kaçırması sıfır olan tek Claude üyesiydi.",
+            "<strong>Çoğunluk oyu faydalı sinyali çöpe attı.</strong> <code>feature_screening:29</code> ve <code>feature_screening:34</code> vakalarında eleştirmen doğru cevabı verdi; iki seferde de diğer iki rol üyesi onu oyla azınlıkta bıraktı.",
+            "<strong>Kazanç sağlayıcı sayısını değil, ortak hatayı izledi.</strong> Üç üyeli 35 konseyin tamamında kazanç, üyelerin aynı vakada ne sıklıkla yanıldığını izledi (sıra korelasyonu −0,83). Sağlayıcı sayısıyla ilişkisi çok daha zayıftı (−0,18). Bu bir betimlemedir: kombinasyonlar örtüşüyor ve ikinci sağlayıcı çok daha zayıf bir yerel modeldi."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Bu deney neyi göstermiyor"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Konseylerin hiçbir zaman işe yaramadığını göstermez. Tek bir öncü modelin zaten 70/71'de olduğu yerde yardımcı olmadıklarını gösterir.",
+            "Athena'nın konsey endpoint'ini ölçmez. Harness modelleri doğrudan çağırdı; Athena'nın kanıt doğrulayıcısı ve tenant bağlamı kullanılmadı, bu yüzden doğrulayıcı uyumu ve organizasyon bağlamı kullanımı <code>NOT_MEASURED</code>.",
+            "Bu vaka setinde CoT, ToT ya da GoT için hiçbir şey kanıtlamaz. Athena konseyindeki CoT, ToT ve GoT etiketleri, üyelerin cevapları üzerinde sonradan yapılan güven birleştirmeleridir; model muhakemesi değildir ve SIMULATED olarak raporlanır. Model çağrılarını düzenleyen bir yöntem olarak akıl yürütme topolojisi, farklı bir görev ailesinde <a href=\"/tr/writing/reasoning-topolojisi-automl-kararlari/\">daha önceki bir çalışmada</a> ölçüldü; o sayılar buraya taşınmaz.",
+            "İkiden fazla sağlayıcı ailesini, birden fazla sıcaklığı ya da birden fazla prompt ailesini kapsamaz."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Sınırlılıklar"
+        },
+        {
+          "type": "list",
+          "items": [
+            "<strong>Tavan.</strong> Tek model 70/71 yaptığı için benchmark bir iyileşme gösteremez.",
+            "<strong>Sağlayıcılar.</strong> Yalnızca iki sağlayıcı ailesine erişilebildi. İkincisi, yerel bir 7B model, çok daha düşük skor aldı (%62,0); onu eklemek çoğunlukla hata ekledi.",
+            "<strong>Çıkarım değil, betimleme.</strong> 35 kombinasyon birbiriyle örtüşüyor ve bağımsız örnek değil.",
+            "<strong>Tek yapılandırma.</strong> Sağlayıcının zorunlu kıldığı tek bir sıcaklık ve tek bir prompt ailesi.",
+            "<strong>Yazarlık.</strong> Vakaların yazarı aynı zamanda harness'ın yazarıdır ve tek modelin tek hatasının (<code>feature_screening:29</code>) referans cevabı tartışmaya açıktır."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Tam liste çalışmanın <a href=\"https://github.com/ercanholasoglu/athena-research/blob/main/research/council-ablation/LIMITATIONS.md\">sınırlılıklar</a> dosyasındadır."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Sırada ne var"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bunlar bulgu değil, plandır. Her biri <a href=\"https://github.com/ercanholasoglu/athena-research/blob/main/research/council-ablation/METHODOLOGY.md#planned-research-research_planned\">metodolojide</a> hipotez, baseline, görev ailesi, metrik, bütçe, durdurma kuralı ve production kabul kapısıyla birlikte <code>RESEARCH_PLANNED</code> olarak kayıtlıdır."
+        },
+        {
+          "type": "list",
+          "items": [
+            "<strong>Önce tavanın altı.</strong> Bir sonraki konsey çalışması, öncü bir tek modelin yanıldığı için seçilmiş vakaları kullanır. Önce kalibrasyonda en az %15 tek model hatası göstermelidir; aksi halde <code>NOT_RUN — CEILING</code> olarak durur.",
+            "<strong>Koruyucu azınlık vetosu.</strong> Kalibre edilmiş bir üye kritik bir risk işaretlediğinde kararı yükselten bir kural, çoğunluk oyunun çöpe attığı itirazı koruyabilir. Test edilmedi; çalıştırılmadan önce ön kayda geçirilecek.",
+            "<strong>Ölçülen bir özellik olarak çeşitlilik.</strong> Karakteristik çeşitlilik kanıtlanmadı. Yalnızca üyelerin hataları hedef görevde ölçülebilir biçimde ilişkisizse ve en güçlü üye tavanın altındaysa önemli olabilir; bunun için birden fazla güçlü sağlayıcı ailesi gerekir."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Program-of-Thought, ReAct, Reflexion ve MCTS feature araması dahil toplam dokuz yöntemin bu vaka setinde ölçülmüş bir sonucu yok. Hiçbiri ürün yeteneği olarak sunulmuyor."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Athena bugün ne yapıyor"
+        },
+        {
+          "type": "paragraph",
+          "text": "Athena varsayılan yolda güçlü tek bir model, deterministik kontroller ve kanıt doğrulayıcısını kullanır. Leakage ya da inandırıcı olmayan bir skor gibi bir şey ters göründüğünde sessizce karar vermez; uyarır ve inceleme ister. Konsey bir ürün iddiası değildir."
+        },
+        {
+          "type": "callout",
+          "title": "Açıklama",
+          "text": "Yazar Athena'yı geliştiriyor. Modeller: Anthropic API üzerinden <code>claude-sonnet-5-5</code> ve <code>claude-haiku-5-5</code>, yerel olarak <code>qwen2.5:7b</code> ve <code>qwen2.5:1.5b</code>. Deneyin sağlayıcı tarafından bildirilen maliyeti 0,71 USD'dir; hiçbir şey sponsorlu değildir. Ham model çıktıları yayımlanmadı; her çağrı ayrıştırılmış cevabını, güvenini, gecikmesini, token sayısını ve sağlayıcının bildirdiği maliyeti tutar."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Yeniden üretilebilirlik"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bu yazının arkasındaki kanıt, Athena'nın ürün kodundan ayrı bir araştırma repository'si olan <a href=\"https://github.com/ercanholasoglu/athena-research\">athena-research</a> içinde, <a href=\"https://github.com/ercanholasoglu/athena-research/tree/main/research/council-ablation\">research/council-ablation</a> altında herkese açıktır (merge commit <code>b1115f3</code>). Klasörde <a href=\"https://github.com/ercanholasoglu/athena-research/blob/main/research/council-ablation/protocol/PREREGISTRATION.md\">ön kayıt</a> ve <a href=\"https://github.com/ercanholasoglu/athena-research/blob/main/research/council-ablation/protocol/AMENDMENTS.md\">amendment'lar</a>, ayrıştırılmış model cevapları, yargıç kaydı, analiz harness'ı, <a href=\"https://github.com/ercanholasoglu/athena-research/blob/main/research/council-ablation/EVIDENCE_MAP.md\">kanıt haritası</a>, <a href=\"https://github.com/ercanholasoglu/athena-research/blob/main/research/council-ablation/METHODOLOGY.md\">metodoloji</a>, <a href=\"https://github.com/ercanholasoglu/athena-research/blob/main/research/council-ablation/LIMITATIONS.md\">sınırlılıklar</a> ve <a href=\"https://github.com/ercanholasoglu/athena-research/blob/main/research/council-ablation/REPRODUCIBILITY.md\">yeniden üretim talimatları</a> yer alır. Analiz, donmuş <a href=\"https://github.com/ercanholasoglu/athena-research/blob/main/research/council-ablation/evidence/council/results.json\">sonuç dosyasını</a> yayımlanan, ham olmayan cevaplardan birebir yeniden üretir."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sekiz <a href=\"https://github.com/ercanholasoglu/athena-research/tree/main/research/council-ablation/notebooks\">notebook</a> donmuş kanıtı yeniden okur; hiçbiri model, sağlayıcı ya da ağ çağrısı yapmaz ve sekizi de temiz bir kernel'de Restart and Run All'dan geçer:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "<a href=\"https://github.com/ercanholasoglu/athena-research/blob/main/research/council-ablation/notebooks/00_protocol_and_datasets.ipynb\">00 protokol ve veri setleri</a>",
+            "<a href=\"https://github.com/ercanholasoglu/athena-research/blob/main/research/council-ablation/notebooks/01_routing_and_jev.ipynb\">01 yönlendirme ve Jev</a>",
+            "<a href=\"https://github.com/ercanholasoglu/athena-research/blob/main/research/council-ablation/notebooks/02_cot_tot_got.ipynb\">02 CoT, ToT ve GoT etiketleri</a>",
+            "<a href=\"https://github.com/ercanholasoglu/athena-research/blob/main/research/council-ablation/notebooks/03_council_judge_critic.ipynb\">03 konsey, yargıç ve eleştirmen</a>",
+            "<a href=\"https://github.com/ercanholasoglu/athena-research/blob/main/research/council-ablation/notebooks/04_react_reflexion_pot.ipynb\">04 ReAct, Reflexion ve Program-of-Thought durumu</a>",
+            "<a href=\"https://github.com/ercanholasoglu/athena-research/blob/main/research/council-ablation/notebooks/05_mcts_feature_strategy.ipynb\">05 MCTS feature stratejisi durumu</a>",
+            "<a href=\"https://github.com/ercanholasoglu/athena-research/blob/main/research/council-ablation/notebooks/06_cost_latency_calibration.ipynb\">06 maliyet, gecikme ve kalibrasyon</a>",
+            "<a href=\"https://github.com/ercanholasoglu/athena-research/blob/main/research/council-ablation/notebooks/07_results_and_recommendations.ipynb\">07 sonuçlar ve öneriler</a>"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "İlgili yazılar"
+        },
+        {
+          "type": "list",
+          "items": [
+            "<a href=\"/tr/writing/jev-ile-sinirli-karar-deneyleri/\">Jev: görülmemiş veri setlerinde tipli sınırlı kararlar</a>: ayrı bir karar korpusunda Jev A–E deneyleri.",
+            "<a href=\"/tr/writing/reasoning-topolojisi-automl-kararlari/\">CoT, ToT, GoT: Akıl Yürütme Topolojisi AutoML Kararlarını Gerçekten İyileştiriyor mu?</a>: farklı bir görev ailesinde akıl yürütme topolojisi.",
+            "<a href=\"/tr/writing/semantik-baglam-veri-anlama/\">Bir AutoML Sistemi Verinizi Gerçekten Anlıyor mu?</a>: semantik bağlam ablasyonu."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Sonuç"
+        },
+        {
+          "type": "paragraph",
+          "text": "Burada daha çok model daha iyi cevap anlamına gelmedi; çünkü tek modelin yanılabileceği neredeyse hiçbir şey kalmamıştı. İki konsey ona eşit kaldı, dördü bir vaka geride kaldı ve hepsi aynı doğrulukta olan tek bir ucuz modelden pahalıya geldi. Dürüst sonuç konseylerin başarısız olduğu değildir. Bu benchmark'ın konseylerin başarılı olduğunu gösteremeyeceği ve bir sonraki testin öncü bir modelin gerçekten yanıldığı yerden başlaması gerektiğidir."
         }
       ]
     }

@@ -658,21 +658,6 @@ table sup {
   background: linear-gradient(90deg, rgba(192, 166, 108, 0.07), transparent);
 }
 
-.source-context {
-  margin-bottom: 30px;
-  padding: 18px 0 1px 20px;
-  border-left: 1px solid var(--accent);
-  background: linear-gradient(90deg, rgba(192, 166, 108, 0.07), transparent);
-}
-
-.source-context strong {
-  color: var(--accent);
-  font-family: var(--mono);
-  font-size: 0.76rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
 .technical-callout strong,
 .principal-variation span {
   color: var(--accent);
