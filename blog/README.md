@@ -22,7 +22,11 @@ new articles load the new UI. Metadata, feeds, search indexes and sitemap includ
 the new entries alongside the existing production entries. Production baseline
 checks prevent replacing current articles with the stale initial recovery.
 
-The RAG/CAG/KAG pages keep their supplied HTML bodies and chart CSS verbatim.
+The RAG/CAG/KAG pages use the supplied HTML bodies. At the user's later request,
+first-person author language was revised to passive voice in both languages,
+including headings, summaries, feeds and search descriptions. All numeric tokens,
+figures, tables, code and chart CSS remain unchanged. `tests/source-hashes.json`
+retains the original body hashes alongside the current approved revision hashes.
 Their body is static HTML; the `body: []` metadata field is intentionally empty
 because the shared legacy renderer is not loaded on these pages. Home and
 writing lists use the existing locale filter without shared script changes.

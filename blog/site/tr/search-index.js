@@ -4,7 +4,7 @@ window.LOS_INDEX = [
     "t": "Küçük bir yerel modelde bilgi grafiği kazandı",
     "u": "/tr/writing/rag-cag-kag/",
     "k": "Yazı",
-    "s": "Aynı 4B modele aynı 200 soruyu RAG, CAG ve KAG ile sorduk. Tek model, tek koşu. rag cag kag llm measurement"
+    "s": "Aynı 4B modele aynı 200 soru RAG, CAG ve KAG ile soruldu. Tek model, tek koşu. rag cag kag llm measurement"
   },
   {
     "t": "What a Chess Engine Actually Does",

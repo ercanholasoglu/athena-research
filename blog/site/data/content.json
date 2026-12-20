@@ -10,7 +10,7 @@
         "slug": "rag-cag-kag"
       },
       "title": "Küçük bir yerel modelde bilgi grafiği kazandı",
-      "description": "Aynı 4B modele aynı 200 soruyu RAG, CAG ve KAG ile sorduk. Tek model, tek koşu.",
+      "description": "Aynı 4B modele aynı 200 soru RAG, CAG ve KAG ile soruldu. Tek model, tek koşu.",
       "tags": [
         "rag",
         "cag",
@@ -36,7 +36,7 @@
         "slug": "rag-cag-kag"
       },
       "title": "On a small local model, the knowledge graph won",
-      "description": "We asked the same 4B model the same 200 questions with RAG, CAG and KAG. One model, one run.",
+      "description": "The same 4B model was asked the same 200 questions with RAG, CAG and KAG. One model, one run.",
       "tags": [
         "rag",
         "cag",
