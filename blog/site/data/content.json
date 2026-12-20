@@ -1,6 +1,58 @@
 {
   "entries": [
     {
+      "id": "rag-cag-kag",
+      "type": "article",
+      "locale": "tr",
+      "slug": "rag-cag-kag",
+      "translation": {
+        "locale": "en",
+        "slug": "rag-cag-kag"
+      },
+      "title": "Küçük bir yerel modelde bilgi grafiği kazandı",
+      "description": "Aynı 4B modele aynı 200 soruyu RAG, CAG ve KAG ile sorduk. Tek model, tek koşu.",
+      "tags": [
+        "rag",
+        "cag",
+        "kag",
+        "llm",
+        "measurement"
+      ],
+      "status": "published",
+      "featured": true,
+      "date": "2026-12-20",
+      "dateLabel": "20 Aralık 2026",
+      "reading_time": "7 dk",
+      "source": "site/tr/writing/rag-cag-kag/index.html",
+      "body": []
+    },
+    {
+      "id": "rag-cag-kag",
+      "type": "article",
+      "locale": "en",
+      "slug": "rag-cag-kag",
+      "translation": {
+        "locale": "tr",
+        "slug": "rag-cag-kag"
+      },
+      "title": "On a small local model, the knowledge graph won",
+      "description": "We asked the same 4B model the same 200 questions with RAG, CAG and KAG. One model, one run.",
+      "tags": [
+        "rag",
+        "cag",
+        "kag",
+        "llm",
+        "measurement"
+      ],
+      "status": "published",
+      "featured": true,
+      "date": "2026-12-20",
+      "dateLabel": "December 20, 2026",
+      "reading_time": "9 min",
+      "source": "site/en/writing/rag-cag-kag/index.html",
+      "body": []
+    },
+    {
       "id": "what-a-chess-engine-actually-does",
       "type": "article",
       "locale": "tr",
