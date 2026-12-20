@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://letsoptimizesomething.blog/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsoptimizesomething.blog/en/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://letsoptimizesomething.blog/tr/"/>
+  </url>
+  <url>
+    <loc>https://letsoptimizesomething.blog/tr/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://letsoptimizesomething.blog/tr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsoptimizesomething.blog/en/"/>
+  </url>
+  <url>
+    <loc>https://letsoptimizesomething.blog/en/writing/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsoptimizesomething.blog/en/writing/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://letsoptimizesomething.blog/tr/writing/"/>
+  </url>
+  <url>
+    <loc>https://letsoptimizesomething.blog/tr/writing/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://letsoptimizesomething.blog/tr/writing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsoptimizesomething.blog/en/writing/"/>
+  </url>
+  <url>
+    <loc>https://letsoptimizesomething.blog/en/writing/history-of-chess-engines/</loc>
+    <lastmod>2026-09-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsoptimizesomething.blog/en/writing/history-of-chess-engines/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://letsoptimizesomething.blog/tr/writing/satranc-motorlarinin-kisa-tarihi/"/>
+  </url>
+  <url><loc>https://letsoptimizesomething.blog/en/writing/how-decision-trees-partition-data/</loc><lastmod>2026-09-27</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://letsoptimizesomething.blog/en/writing/how-decision-trees-partition-data/"/><xhtml:link rel="alternate" hreflang="tr" href="https://letsoptimizesomething.blog/tr/writing/karar-agaclari-veriyi-nasil-boler/"/></url>
+  <url><loc>https://letsoptimizesomething.blog/tr/writing/karar-agaclari-veriyi-nasil-boler/</loc><lastmod>2026-09-27</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://letsoptimizesomething.blog/tr/writing/karar-agaclari-veriyi-nasil-boler/"/><xhtml:link rel="alternate" hreflang="en" href="https://letsoptimizesomething.blog/en/writing/how-decision-trees-partition-data/"/></url>
+  <url><loc>https://letsoptimizesomething.blog/en/writing/loss-functions-and-output-units/</loc><lastmod>2026-09-27</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://letsoptimizesomething.blog/en/writing/loss-functions-and-output-units/"/><xhtml:link rel="alternate" hreflang="tr" href="https://letsoptimizesomething.blog/tr/writing/kayip-fonksiyonlari-ve-cikti-birimleri/"/></url>
+  <url><loc>https://letsoptimizesomething.blog/tr/writing/kayip-fonksiyonlari-ve-cikti-birimleri/</loc><lastmod>2026-09-27</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://letsoptimizesomething.blog/tr/writing/kayip-fonksiyonlari-ve-cikti-birimleri/"/><xhtml:link rel="alternate" hreflang="en" href="https://letsoptimizesomething.blog/en/writing/loss-functions-and-output-units/"/></url>
+  <url><loc>https://letsoptimizesomething.blog/en/writing/understanding-the-transformer/</loc><lastmod>2026-09-27</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://letsoptimizesomething.blog/en/writing/understanding-the-transformer/"/><xhtml:link rel="alternate" hreflang="tr" href="https://letsoptimizesomething.blog/tr/writing/transformer-i-anlamak/"/></url>
+  <url><loc>https://letsoptimizesomething.blog/tr/writing/transformer-i-anlamak/</loc><lastmod>2026-09-27</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://letsoptimizesomething.blog/tr/writing/transformer-i-anlamak/"/><xhtml:link rel="alternate" hreflang="en" href="https://letsoptimizesomething.blog/en/writing/understanding-the-transformer/"/></url>
+  <url>
+    <loc>https://letsoptimizesomething.blog/tr/writing/satranc-motorlarinin-kisa-tarihi/</loc>
+    <lastmod>2026-09-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://letsoptimizesomething.blog/tr/writing/satranc-motorlarinin-kisa-tarihi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsoptimizesomething.blog/en/writing/history-of-chess-engines/"/>
+  </url>
+  <url>
+    <loc>https://letsoptimizesomething.blog/en/writing/introducing-atropos/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsoptimizesomething.blog/en/writing/introducing-atropos/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://letsoptimizesomething.blog/tr/writing/atropos-giris/"/>
+  </url>
+  <url>
+    <loc>https://letsoptimizesomething.blog/tr/writing/atropos-giris/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://letsoptimizesomething.blog/tr/writing/atropos-giris/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsoptimizesomething.blog/en/writing/introducing-atropos/"/>
+  </url>
+  <url>
+    <loc>https://letsoptimizesomething.blog/en/notes/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsoptimizesomething.blog/en/notes/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://letsoptimizesomething.blog/tr/notes/"/>
+  </url>
+  <url>
+    <loc>https://letsoptimizesomething.blog/tr/notes/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://letsoptimizesomething.blog/tr/notes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsoptimizesomething.blog/en/notes/"/>
+  </url>
+  <url>
+    <loc>https://letsoptimizesomething.blog/en/projects/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsoptimizesomething.blog/en/projects/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://letsoptimizesomething.blog/tr/projects/"/>
+  </url>
+  <url>
+    <loc>https://letsoptimizesomething.blog/tr/projects/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://letsoptimizesomething.blog/tr/projects/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsoptimizesomething.blog/en/projects/"/>
+  </url>
+  <url>
+    <loc>https://letsoptimizesomething.blog/en/projects/atropos/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsoptimizesomething.blog/en/projects/atropos/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://letsoptimizesomething.blog/tr/projects/atropos/"/>
+  </url>
+  <url>
+    <loc>https://letsoptimizesomething.blog/tr/projects/atropos/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://letsoptimizesomething.blog/tr/projects/atropos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsoptimizesomething.blog/en/projects/atropos/"/>
+  </url>
+  <url>
+    <loc>https://letsoptimizesomething.blog/en/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsoptimizesomething.blog/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://letsoptimizesomething.blog/tr/about/"/>
+  </url>
+  <url>
+    <loc>https://letsoptimizesomething.blog/tr/about/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://letsoptimizesomething.blog/tr/about/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letsoptimizesomething.blog/en/about/"/>
+  </url>
+  <url><loc>https://letsoptimizesomething.blog/en/projects/athena/</loc><lastmod>2026-10-23</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://letsoptimizesomething.blog/en/projects/athena/"/><xhtml:link rel="alternate" hreflang="tr" href="https://letsoptimizesomething.blog/tr/projects/athena/"/></url>
+  <url><loc>https://letsoptimizesomething.blog/tr/projects/athena/</loc><lastmod>2026-10-23</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://letsoptimizesomething.blog/tr/projects/athena/"/><xhtml:link rel="alternate" hreflang="en" href="https://letsoptimizesomething.blog/en/projects/athena/"/></url>
+  <url><loc>https://letsoptimizesomething.blog/en/writing/jev-bounded-decisions/</loc><lastmod>2026-10-22</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://letsoptimizesomething.blog/en/writing/jev-bounded-decisions/"/><xhtml:link rel="alternate" hreflang="tr" href="https://letsoptimizesomething.blog/tr/writing/jev-ile-sinirli-karar-deneyleri/"/></url>
+  <url><loc>https://letsoptimizesomething.blog/tr/writing/jev-ile-sinirli-karar-deneyleri/</loc><lastmod>2026-10-22</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://letsoptimizesomething.blog/tr/writing/jev-ile-sinirli-karar-deneyleri/"/><xhtml:link rel="alternate" hreflang="en" href="https://letsoptimizesomething.blog/en/writing/jev-bounded-decisions/"/></url>
+  <url><loc>https://letsoptimizesomething.blog/en/writing/reasoning-topology-automl-decisions/</loc><lastmod>2026-10-29</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://letsoptimizesomething.blog/en/writing/reasoning-topology-automl-decisions/"/><xhtml:link rel="alternate" hreflang="tr" href="https://letsoptimizesomething.blog/tr/writing/reasoning-topolojisi-automl-kararlari/"/></url>
+  <url><loc>https://letsoptimizesomething.blog/tr/writing/reasoning-topolojisi-automl-kararlari/</loc><lastmod>2026-10-29</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://letsoptimizesomething.blog/tr/writing/reasoning-topolojisi-automl-kararlari/"/><xhtml:link rel="alternate" hreflang="en" href="https://letsoptimizesomething.blog/en/writing/reasoning-topology-automl-decisions/"/></url>
+  <url><loc>https://letsoptimizesomething.blog/en/writing/semantic-context-dataset-understanding/</loc><lastmod>2026-10-29</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://letsoptimizesomething.blog/en/writing/semantic-context-dataset-understanding/"/><xhtml:link rel="alternate" hreflang="tr" href="https://letsoptimizesomething.blog/tr/writing/semantik-baglam-veri-anlama/"/></url>
+  <url><loc>https://letsoptimizesomething.blog/tr/writing/semantik-baglam-veri-anlama/</loc><lastmod>2026-10-29</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://letsoptimizesomething.blog/tr/writing/semantik-baglam-veri-anlama/"/><xhtml:link rel="alternate" hreflang="en" href="https://letsoptimizesomething.blog/en/writing/semantic-context-dataset-understanding/"/></url>
+</urlset>

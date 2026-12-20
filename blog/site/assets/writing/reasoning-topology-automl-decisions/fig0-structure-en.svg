@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img">
+<title>CoT · one call · ToT · five calls · GoT · five calls</title>
+<text x="20" y="22" fill="#f3ecde" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="14">CoT · one call</text>
+<rect x="20" y="40" width="270" height="34" fill="none" stroke="#4a4a43" stroke-width="1"/>
+<text x="155.0" y="62" text-anchor="middle" fill="#aaa191" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="12">step 1</text>
+<path d="M155 74 L155 88" stroke="#756e63" stroke-width="1.1"/>
+<rect x="20" y="88" width="270" height="34" fill="none" stroke="#4a4a43" stroke-width="1"/>
+<text x="155.0" y="110" text-anchor="middle" fill="#aaa191" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="12">step 2</text>
+<path d="M155 122 L155 136" stroke="#756e63" stroke-width="1.1"/>
+<rect x="20" y="136" width="270" height="34" fill="none" stroke="#4a4a43" stroke-width="1"/>
+<text x="155.0" y="158" text-anchor="middle" fill="#aaa191" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="12">step 3</text>
+<path d="M155 170 L155 184" stroke="#756e63" stroke-width="1.1"/>
+<rect x="20" y="184" width="270" height="34" fill="none" stroke="#d95926" stroke-width="1"/>
+<text x="155.0" y="206" text-anchor="middle" fill="#f3ecde" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="12">decision</text>
+<text x="310" y="22" fill="#f3ecde" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="14">ToT · five calls</text>
+<rect x="310" y="40" width="270" height="34" fill="none" stroke="#4a4a43" stroke-width="1"/>
+<text x="445.0" y="62" text-anchor="middle" fill="#aaa191" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="12">propose 3 options</text>
+<path d="M445 74 L445 88" stroke="#756e63" stroke-width="1.1"/>
+<rect x="310" y="88" width="270" height="34" fill="none" stroke="#4a4a43" stroke-width="1"/>
+<text x="445.0" y="110" text-anchor="middle" fill="#aaa191" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="12">evaluate each in isolation (+2 refinements)</text>
+<path d="M445 122 L445 136" stroke="#756e63" stroke-width="1.1"/>
+<rect x="310" y="136" width="270" height="34" fill="none" stroke="#4a4a43" stroke-width="1"/>
+<text x="445.0" y="158" text-anchor="middle" fill="#aaa191" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="12">keep the 2 best (deterministic)</text>
+<path d="M445 170 L445 184" stroke="#756e63" stroke-width="1.1"/>
+<rect x="310" y="184" width="270" height="34" fill="none" stroke="#d95926" stroke-width="1"/>
+<text x="445.0" y="206" text-anchor="middle" fill="#f3ecde" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="12">select</text>
+<text x="600" y="22" fill="#f3ecde" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="14">GoT · five calls</text>
+<rect x="600" y="40" width="270" height="34" fill="none" stroke="#4a4a43" stroke-width="1"/>
+<text x="735.0" y="62" text-anchor="middle" fill="#aaa191" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="12">claims from evidence</text>
+<path d="M735 74 L735 88" stroke="#756e63" stroke-width="1.1"/>
+<rect x="600" y="88" width="270" height="34" fill="none" stroke="#4a4a43" stroke-width="1"/>
+<text x="735.0" y="110" text-anchor="middle" fill="#aaa191" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="12">candidates</text>
+<path d="M735 122 L735 136" stroke="#756e63" stroke-width="1.1"/>
+<rect x="600" y="136" width="270" height="34" fill="none" stroke="#4a4a43" stroke-width="1"/>
+<text x="735.0" y="158" text-anchor="middle" fill="#aaa191" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="12">typed edges + claim conflicts</text>
+<path d="M735 170 L735 184" stroke="#756e63" stroke-width="1.1"/>
+<rect x="600" y="184" width="270" height="34" fill="none" stroke="#4a4a43" stroke-width="1"/>
+<text x="735.0" y="206" text-anchor="middle" fill="#aaa191" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="12">propagate scores (deterministic)</text>
+<path d="M735 218 L735 232" stroke="#756e63" stroke-width="1.1"/>
+<rect x="600" y="232" width="270" height="34" fill="none" stroke="#d95926" stroke-width="1"/>
+<text x="735.0" y="254" text-anchor="middle" fill="#f3ecde" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="12">merge or decide</text>
+</svg>
