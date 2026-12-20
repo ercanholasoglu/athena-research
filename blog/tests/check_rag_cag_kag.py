@@ -26,7 +26,8 @@ for entry in new:
     assert not any(key in entry for key in ('series', 'part'))
     assert f'hreflang="{other}"' in page
     assert f'href="/{other}/writing/rag-cag-kag/" hreflang="{other}"' in page
-    assert page.index('/posts/rag-cag-kag/site.css') < page.index('/posts/rag-cag-kag/charts.css')
+    assert page.index('/site.css') < page.index('/posts/rag-cag-kag/charts.css') < page.index('/posts/rag-cag-kag/article.css')
+    assert page.index(f'/{lang}/search-index.js') < page.index('src="/site.js"')
     assert '/assets/site.js' not in page, 'Do not replace the supplied HTML with structured content'
     for src in re.findall(r'(?:src|href)="(/[^"#]*)"', page):
         path = SITE / src.lstrip('/')
@@ -34,6 +35,15 @@ for entry in new:
             path /= 'index.html'
         assert path.exists(), f'Broken local link: {src}'
 assert hashlib.sha256((SITE / 'posts/rag-cag-kag/charts.css').read_bytes()).hexdigest() == hashes['charts']
+for file, expected in hashes['ui'].items():
+    assert hashlib.sha256((SITE / file).read_bytes()).hexdigest() == expected, f'Supplied UI changed: {file}'
+for lang in ('tr', 'en'):
+    script = (SITE / lang / 'search-index.js').read_text()
+    index = json.loads(script.split('window.LOS_INDEX = ', 1)[1].removesuffix(';\n'))
+    published = [e for e in entries if e['locale'] == lang and e['status'] == 'published']
+    assert len(index) == len(published)
+    assert all(item['u'].startswith(f'/{lang}/') for item in index)
+    assert sum(item['u'] == f'/{lang}/writing/rag-cag-kag/' for item in index) == 1
 
 for lang, feed_path in [('tr', 'rss.xml'), ('tr', 'tr/rss.xml'), ('en', 'en/rss.xml')]:
     channel = ET.parse(SITE / feed_path).getroot().find('channel')

@@ -23,7 +23,7 @@ try {
         assert.equal(await page.locator('[data-toc] a').count(), await page.locator('.prose h2').count());
         assert.ok(await page.locator('[data-toc] a').count() > 0);
         assert.equal(await page.locator('.track.na em').textContent(), lang === 'tr' ? 'sığmadı, koşmadı' : 'did not fit, not run');
-        assert.equal(await page.locator('html').getAttribute('data-theme'), theme);
+        assert.equal(await page.evaluate(() => getComputedStyle(document.body).backgroundColor), theme === 'dark' ? 'rgb(13, 20, 22)' : 'rgb(255, 255, 255)');
         const geometry = await page.evaluate(() => ({
           pageOverflow: document.documentElement.scrollWidth > innerWidth,
           chartOverflow: [...document.querySelectorAll('figure.chart')].some(el => el.scrollWidth > el.clientWidth + 1 || el.getBoundingClientRect().right > innerWidth),
@@ -40,14 +40,30 @@ try {
         assert.equal(await page.locator('html').getAttribute('data-theme'), theme === 'dark' ? 'light' : 'dark');
         await page.locator('[data-theme-toggle]').click();
         await page.locator('[data-toc] a').first().click();
-        assert.match(new URL(page.url()).hash, /^#section-1$/);
+        assert.equal(new URL(page.url()).hash, `#${lang}-b1`);
+        await page.locator('[data-search]').click();
+        const search = page.getByRole('searchbox', { name: lang === 'tr' ? 'Ara' : 'Search', exact: true });
+        await search.fill(lang === 'tr' ? 'bilgi grafiği kazandı' : 'knowledge graph won');
+        const result = page.locator(`dialog.k a[href="/${lang}/writing/rag-cag-kag/"]`);
+        await result.waitFor();
+        assert.equal(await page.locator(`dialog.k a:not([href^="/${lang}/"])`).count(), 0);
+        const otherLang = lang === 'tr' ? 'en' : 'tr';
+        assert.equal(await page.locator(`dialog.k a[href^="/${otherLang}/"]`).count(), 0);
+        await page.keyboard.press('Escape');
+        await page.keyboard.press('Control+k');
+        await search.waitFor();
+        await page.keyboard.press('Escape');
+        await page.locator('h1').click();
+        await page.keyboard.press('/');
+        await search.waitFor();
+        await page.keyboard.press('Escape');
         await page.evaluate(() => scrollTo(0, 0));
         await page.screenshot({ path: `test-results/${lang}-${theme}-${width}.png`, fullPage: true });
         assert.deepEqual(errors, []);
         const source = await readFile(`site/${lang}/writing/rag-cag-kag/index.html`, 'utf8');
         assert.ok(source.includes('datetime="2026-12-19"'));
         await context.close();
-        console.log(`PASS ${lang} ${theme} ${width}px: TOC, copy, theme persistence, chart geometry`);
+        console.log(`PASS ${lang} ${theme} ${width}px: TOC, copy, themes, charts, locale search and shortcuts`);
       }
     }
     // Existing listing renderer must include only this locale's new entry.

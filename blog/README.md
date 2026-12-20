@@ -26,13 +26,21 @@ Their body is static HTML; the `body: []` metadata field is intentionally empty
 because the shared legacy renderer is not loaded on these pages. Home and
 writing lists use the existing locale filter without shared script changes.
 
-The requested new UI bundle (`letsoptimizesomething-ui/site.css` and `site.js`)
-was not supplied and is absent locally. `site/posts/rag-cag-kag/site.css` and
-`site.js` are article-only compatibility assets written for the supplied markup,
-not a copy of that bundle. Existing pages still load their original assets.
-There is no existing search or `window.LOS_INDEX` in this site; no global search
-was introduced. The original `/rss.xml` stays Turkish; `/tr/rss.xml` mirrors it
-and `/en/rss.xml` contains the published English articles.
+The user supplied the original new UI files on 2026-12-20: Downloads/site.css
+and Downloads/site.txt (JavaScript). They are copied verbatim to `site/site.css`
+and `site/site.js`, and replace the initial compatibility implementation.
+Only the two new article routes load these files; existing pages retain their
+original assets and design. `site/posts/rag-cag-kag/article.css` contains small
+integration fixes for mobile navigation, the CAG non-run label and the column
+width for this article without marginal notes. The article is not in a series.
+
+Each article loads a locale-specific `search-index.js` before the supplied JS.
+The indexes include only published entries of that locale. Regenerate them with
+`python3 scripts/build_search_index.py` after changing content metadata.
+The original `/rss.xml` stays Turkish; `/tr/rss.xml` mirrors it and `/en/rss.xml`
+contains the published English articles. The rest of the new UI bundle
+(prototype, head snippet and templates) was not provided, so no sitewide
+template migration was attempted.
 
 Run `npm run check` for metadata, source hashes, links and feed checks. To run
 the browser suite, install the pinned Playwright development dependency and its

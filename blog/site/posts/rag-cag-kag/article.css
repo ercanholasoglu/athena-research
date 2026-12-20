@@ -1,0 +1,20 @@
+/* Integration fixes for this standalone article; supplied site/charts assets stay verbatim. */
+.track.na{height:auto;min-height:26px}
+.track.na em{line-height:1.2}
+/* This article has no marginal notes; keep the full chart and table column. */
+@media(min-width:1240px){.prose{padding-right:0}}
+@media(max-width:700px){
+  html{scroll-padding-top:140px}
+  .top .wrap{padding-block:8px}
+  .brand b{display:block}
+  .tools{margin-left:auto}
+  .nav{order:3;width:100%;justify-content:space-between}
+  .nav a{padding:6px}
+}
+@media(max-width:420px){
+  .chart{padding-inline:12px}
+  .br{column-gap:6px}
+  .track.na{min-height:32px;padding-inline:4px}
+  .track.na em{line-height:1.1}
+  .ph{flex-wrap:wrap}
+}
