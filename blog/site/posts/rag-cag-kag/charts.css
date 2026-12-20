@@ -1,0 +1,98 @@
+/* RAG/CAG/KAG yazısı: grafik ve özet blokları (site.css'ten sonra yükle) */
+:root{
+  --c-rag:light-dark(#257de0,#338ced);
+  --c-cag:light-dark(#f47230,#e76624);
+  --c-kag:light-dark(#00b894,#00a888);
+  --c-ok:light-dark(#008a17,#0aac23);
+  --c-year:light-dark(#6a4ce2,#9887ef);
+  --c-other:light-dark(#c3c9cd,#3d4b51);
+  --on-fill:light-dark(#ffffff,#0d1416);
+  --track:light-dark(#eef1f2,#16232a);
+}
+.m-rag{background:var(--c-rag)}.m-cag{background:var(--c-cag)}.m-kag{background:var(--c-kag)}
+.s0{background:var(--c-ok)}.s1{background:var(--c-year)}.s2{background:var(--c-other)}
+
+/* başlık yanındaki "tek model, tek koşu" notu */
+.caveat{display:inline-block;margin:16px 0 0;padding:8px 14px;border-radius:10px;border:1px solid var(--rule);background:var(--bg2);font-size:15px;line-height:1.45;color:var(--muted);max-width:62ch}
+.caveat b{color:var(--ink);font-weight:600}
+.article-head p.dek{margin-top:16px}
+
+/* üç büyük sayı */
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:30px;max-width:900px}
+.stats div{border-top:3px solid var(--ink);padding-top:12px}
+.stats strong{display:block;font:400 clamp(40px,5.4vw,60px)/1 var(--serif)}
+.stats span{display:block;font-size:15px;color:var(--muted);margin-top:8px;line-height:1.4}
+@media(max-width:600px){.stats{grid-template-columns:minmax(0,1fr);gap:16px}.stats div{display:grid;grid-template-columns:110px minmax(0,1fr);align-items:baseline;gap:12px}.stats strong{font-size:38px}.stats span{margin:0}}
+
+/* grafik kabı */
+.prose>.chart{max-width:760px}
+.chart{margin:2em 0;padding:20px 22px;border:1px solid var(--rule);border-radius:14px;background:var(--bg)}
+.ch-head b{display:block;font:600 17px/1.3 var(--sans)}
+.ch-head span{display:block;font-size:14px;color:var(--muted);margin-top:3px}
+.lg-row{display:flex;flex-wrap:wrap;gap:6px 16px;margin:14px 0 4px;font-size:14px;color:var(--muted)}
+.lg-row span{display:inline-flex;align-items:center;gap:7px}
+.lg-row i{width:12px;height:12px;border-radius:3px;display:inline-block}
+.chart figcaption{border-top:1px solid var(--rule);padding-top:12px;margin-top:16px}
+
+/* yatay çubuklar */
+.br,.rr,.axis{display:grid;grid-template-columns:44px minmax(0,1fr) 52px;gap:10px;align-items:center;font-size:14px;min-height:28px}
+.bn{font:600 13px var(--mono);color:var(--ink)}
+.bv{font-variant-numeric:tabular-nums;color:var(--ink);text-align:right}
+.track{position:relative;height:18px;background:var(--track);border-radius:0 4px 4px 0}
+.track i{display:block;height:100%;border-radius:0 4px 4px 0;min-width:3px}
+.track.na{background:transparent;border:1px dashed var(--rule);border-radius:4px;display:flex;align-items:center;padding-inline:10px}
+.track.na em{font-size:13px;color:var(--muted)}
+.bars2 .grp{padding:10px 0;border-top:1px solid var(--rule)}
+.bars2 .grp:first-child{border-top:0}
+.gl{font-size:13px;color:var(--muted);margin-bottom:4px}
+
+/* soru türü panelleri */
+.panels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:10px}
+@media(max-width:620px){.panels{grid-template-columns:minmax(0,1fr)}}
+.panel{border:1px solid var(--rule);border-radius:12px;padding:12px 14px}
+.panel.hl{border:2px solid var(--c-kag);background:color-mix(in srgb,var(--c-kag) 6%,var(--bg))}
+.ph{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:6px}
+.ph b{font-size:15px}
+.pbadge{font-size:12px;font-weight:600;padding:3px 8px;border-radius:99px;background:var(--bg2);color:var(--ink);border:1px solid var(--rule);white-space:nowrap}
+.pnote{font-size:13px;line-height:1.45;color:var(--muted);margin:10px 0 0;padding-left:10px;border-left:2px solid var(--c-year)}
+
+/* yığılmış çubuklar (Compare) */
+.stacks{margin-top:8px}
+.sr{display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 10px;align-items:center;padding:8px 0;border-top:1px solid var(--rule);font-size:14px}
+.sr:first-child{border-top:0}
+.stack{display:flex;gap:2px;height:22px}
+.stack i{display:flex;align-items:center;justify-content:center;min-width:3px;font:600 12px var(--sans);font-style:normal}
+.stack i:first-child{border-radius:0}
+.stack i:last-child{border-radius:0 4px 4px 0}
+.stack .s0,.stack .s1{color:var(--on-fill)}
+.stack .s2{color:var(--ink)}
+.sv{grid-column:2;font-size:13px;color:var(--muted)}
+
+/* maliyet: bir kez + soru başı */
+.cost{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:18px;margin-top:14px}
+@media(max-width:620px){.cost{grid-template-columns:minmax(0,1fr)}}
+.cost small{display:block;font-size:13px;color:var(--muted);margin-bottom:8px}
+.once{border-right:1px solid var(--rule);padding-right:18px}
+@media(max-width:620px){.once{border-right:0;border-bottom:1px solid var(--rule);padding:0 0 14px}}
+.once strong{display:block;font:400 44px/1 var(--serif)}
+.once p{font-size:14px;color:var(--muted);margin:10px 0 0;line-height:1.45}
+.rr,.axis{grid-template-columns:44px minmax(0,1fr) 92px}
+.rv{font-size:13px;font-variant-numeric:tabular-nums;color:var(--ink);text-align:right;white-space:nowrap}
+.rtrack{position:relative;height:18px;background:var(--track)}
+.rtrack i{position:absolute;top:0;bottom:0;min-width:4px;border-radius:4px}
+.ticks{position:relative;height:18px;border-top:1px solid var(--rule)}
+.ticks span{position:absolute;top:3px;transform:translateX(-50%);font-size:12px;color:var(--muted);white-space:nowrap}
+.ticks span:first-child{transform:none}
+.ticks span:last-child{transform:translateX(-100%)}
+
+/* sonuç tablosu */
+.prose .tbl tr.win td{font-weight:600}
+.prose .tbl tr.na td{color:var(--muted);font-style:italic}
+.meta-line{font:13px var(--mono);color:var(--muted)}
+@media(max-width:600px){.prose .tbl table{font-size:13px}}
+
+/* terimler ve metrikler */
+.prose .note ul.terms{margin:8px 0 0;padding-inline-start:1.1em;font-size:15px}
+.prose .note ul.terms li{margin:5px 0}
+.prose ul.metrics li{margin-bottom:.7em}
+.prose .tbl td small{color:var(--muted);font-size:13px;line-height:1.35;display:inline-block;margin-top:2px}

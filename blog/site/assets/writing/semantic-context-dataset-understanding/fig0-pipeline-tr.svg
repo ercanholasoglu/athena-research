@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 422" width="760" height="422" role="img">
+<title>Profil (her koşulda aynı baytlar): isimler, tipler, aralıklar, hedefle ilişki → A · başka bir şey yok → B · + öz-çıkarım aşaması (her kolon için rol) → C · + veri sahibi sözlüğü → D · + iş kuralları, kod sözlüğü, kısıtlar → E · D + profile karşı doğrulama aşaması → Analiz: problem, satır düzeyi, kimlikler, sızıntı, kaldıraçlar, metrik, bölme → Öznitelik mühendisliği: öner + 6 adayı değerlendir → Çalıştırıldı ve skorlandı: doğrulayıcı, dağıtım-maskeli test</title>
+<rect x="20" y="10" width="720" height="34" fill="none" stroke="#4a4a43" stroke-width="1"/>
+<text x="380.0" y="32" text-anchor="middle" fill="#aaa191" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="12.5">Profil (her koşulda aynı baytlar): isimler, tipler, aralıklar, hedefle ilişki</text>
+<rect x="60" y="60" width="640" height="34" fill="none" stroke="#3987e5" stroke-width="1"/>
+<text x="380.0" y="82" text-anchor="middle" fill="#aaa191" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="12.5">A · başka bir şey yok</text>
+<rect x="60" y="102" width="640" height="34" fill="none" stroke="#d95926" stroke-width="1"/>
+<text x="380.0" y="124" text-anchor="middle" fill="#aaa191" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="12.5">B · + öz-çıkarım aşaması (her kolon için rol)</text>
+<rect x="60" y="144" width="640" height="34" fill="none" stroke="#199e70" stroke-width="1"/>
+<text x="380.0" y="166" text-anchor="middle" fill="#aaa191" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="12.5">C · + veri sahibi sözlüğü</text>
+<rect x="60" y="186" width="640" height="34" fill="none" stroke="#c98500" stroke-width="1"/>
+<text x="380.0" y="208" text-anchor="middle" fill="#aaa191" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="12.5">D · + iş kuralları, kod sözlüğü, kısıtlar</text>
+<rect x="60" y="228" width="640" height="34" fill="none" stroke="#d55181" stroke-width="1"/>
+<text x="380.0" y="250" text-anchor="middle" fill="#aaa191" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="12.5">E · D + profile karşı doğrulama aşaması</text>
+<rect x="20" y="278" width="720" height="34" fill="none" stroke="#4a4a43" stroke-width="1"/>
+<text x="380.0" y="300" text-anchor="middle" fill="#aaa191" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="12.5">Analiz: problem, satır düzeyi, kimlikler, sızıntı, kaldıraçlar, metrik, bölme</text>
+<rect x="20" y="326" width="720" height="34" fill="none" stroke="#4a4a43" stroke-width="1"/>
+<text x="380.0" y="348" text-anchor="middle" fill="#aaa191" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="12.5">Öznitelik mühendisliği: öner + 6 adayı değerlendir</text>
+<rect x="20" y="374" width="720" height="34" fill="none" stroke="#d95926" stroke-width="1"/>
+<text x="380.0" y="396" text-anchor="middle" fill="#f3ecde" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="12.5">Çalıştırıldı ve skorlandı: doğrulayıcı, dağıtım-maskeli test</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 484" width="560" height="484" role="img">
+<title>decision-corpus-v1 · 279 test cases, synthetic data → A → B: labels only → typed semantics → Concern: gains may be benchmark-specific → decision-corpus-v2 · 16 real datasets → 10 development / 6 unseen holdout (split by dataset) → B / C / D / E frozen and pre-registered → One-shot evaluation on the unseen datasets</title>
+<rect x="40" y="10" width="480" height="44" fill="none" stroke="#4a4a43" stroke-width="1"/>
+<text x="280.0" y="37.0" text-anchor="middle" fill="#aaa191" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="15">decision-corpus-v1 · 279 test cases, synthetic data</text>
+<path d="M280.0 58 V74" stroke="#756e63" stroke-width="1.2"/>
+<path d="M275.0 69 L280.0 76 L285.0 69" fill="none" stroke="#756e63" stroke-width="1.2"/>
+<rect x="40" y="80" width="480" height="44" fill="none" stroke="#4a4a43" stroke-width="1"/>
+<text x="280.0" y="107.0" text-anchor="middle" fill="#aaa191" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="15">A → B: labels only → typed semantics</text>
+<path d="M280.0 128 V144" stroke="#756e63" stroke-width="1.2"/>
+<path d="M275.0 139 L280.0 146 L285.0 139" fill="none" stroke="#756e63" stroke-width="1.2"/>
+<rect x="40" y="150" width="480" height="44" fill="none" stroke="#c0a66c" stroke-width="1"/>
+<text x="280.0" y="177.0" text-anchor="middle" fill="#f3ecde" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="15">Concern: gains may be benchmark-specific</text>
+<path d="M280.0 198 V214" stroke="#756e63" stroke-width="1.2"/>
+<path d="M275.0 209 L280.0 216 L285.0 209" fill="none" stroke="#756e63" stroke-width="1.2"/>
+<rect x="40" y="220" width="480" height="44" fill="none" stroke="#4a4a43" stroke-width="1"/>
+<text x="280.0" y="247.0" text-anchor="middle" fill="#aaa191" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="15">decision-corpus-v2 · 16 real datasets</text>
+<path d="M280.0 268 V284" stroke="#756e63" stroke-width="1.2"/>
+<path d="M275.0 279 L280.0 286 L285.0 279" fill="none" stroke="#756e63" stroke-width="1.2"/>
+<rect x="40" y="290" width="480" height="44" fill="none" stroke="#4a4a43" stroke-width="1"/>
+<text x="280.0" y="317.0" text-anchor="middle" fill="#aaa191" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="15">10 development / 6 unseen holdout (split by dataset)</text>
+<path d="M280.0 338 V354" stroke="#756e63" stroke-width="1.2"/>
+<path d="M275.0 349 L280.0 356 L285.0 349" fill="none" stroke="#756e63" stroke-width="1.2"/>
+<rect x="40" y="360" width="480" height="44" fill="none" stroke="#4a4a43" stroke-width="1"/>
+<text x="280.0" y="387.0" text-anchor="middle" fill="#aaa191" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="15">B / C / D / E frozen and pre-registered</text>
+<path d="M280.0 408 V424" stroke="#756e63" stroke-width="1.2"/>
+<path d="M275.0 419 L280.0 426 L285.0 419" fill="none" stroke="#756e63" stroke-width="1.2"/>
+<rect x="40" y="430" width="480" height="44" fill="none" stroke="#c0a66c" stroke-width="1"/>
+<text x="280.0" y="457.0" text-anchor="middle" fill="#f3ecde" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="15">One-shot evaluation on the unseen datasets</text>
+</svg>

@@ -1,0 +1,12 @@
+{
+  "name": "letsoptimizesomething-blog-checks",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "bash scripts/check_blog.sh && python3 tests/check_rag_cag_kag.py",
+    "test:browser": "node tests/rag-cag-kag.browser.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.66.0"
+  }
+}

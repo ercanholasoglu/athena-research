@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="549.36pt" height="215.433396pt" viewBox="0 0 549.36 215.433396" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 215.433396 
+L 549.36 215.433396 
+L 549.36 0 
+L 0 0 
+L 0 215.433396 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 18 54.088302 
+L 531.36 54.088302 
+" clip-path="url(#pb6e4d528b4)" style="fill: none; stroke: #2a2b27; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 18 88.607547 
+L 531.36 88.607547 
+" clip-path="url(#pb6e4d528b4)" style="fill: none; stroke: #2a2b27; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 18 119.988679 
+L 531.36 119.988679 
+" clip-path="url(#pb6e4d528b4)" style="fill: none; stroke: #2a2b27; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 18 151.369811 
+L 531.36 151.369811 
+" clip-path="url(#pb6e4d528b4)" style="fill: none; stroke: #2a2b27; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 18 182.750943 
+L 531.36 182.750943 
+" clip-path="url(#pb6e4d528b4)" style="fill: none; stroke: #2a2b27; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 10px; font-family: 'Inter', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #756e63" x="90.645283" y="43.661792" transform="rotate(-0 90.645283 43.661792)">Explanation</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10px; font-family: 'Inter', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #756e63" x="163.290566" y="43.661792" transform="rotate(-0 163.290566 43.661792)">HPO</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: 'Inter', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #756e63" x="235.935849" y="43.661792" transform="rotate(-0 235.935849 43.661792)">Girdi token'ı</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'Inter', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #756e63" x="318.26717" y="43.661792" transform="rotate(-0 318.26717 43.661792)">ECE (expl / HPO)</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'Inter', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #756e63" x="434.499623" y="43.661792" transform="rotate(-0 434.499623 43.661792)">Hüküm</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11px; font-family: 'Inter', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #f3ecde" x="22.843019" y="76.981481" transform="rotate(-0 22.843019 76.981481)">Jev B</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 11px; font-family: 'Inter', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #aaa191" x="90.645283" y="76.981481" transform="rotate(-0 90.645283 76.981481)">%58,3</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 11px; font-family: 'Inter', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #aaa191" x="163.290566" y="76.981481" transform="rotate(-0 163.290566 76.981481)">%45,8</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 11px; font-family: 'Inter', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #aaa191" x="235.935849" y="76.981481" transform="rotate(-0 235.935849 76.981481)">1,00×</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 11px; font-family: 'Inter', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #aaa191" x="318.26717" y="76.981481" transform="rotate(-0 318.26717 76.981481)">0,291 / 0,197</text>
+   </g>
+   <g id="text_11">
+    <g id="patch_2">
+     <path d="M 431.174623 81.724891 
+L 489.298295 81.724891 
+L 489.298295 64.109071 
+L 431.174623 64.109071 
+L 431.174623 81.724891 
+z
+" style="fill: none; stroke: #aaa191; stroke-width: 0.9; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #aaa191" x="434.499623" y="76.117665" transform="rotate(-0 434.499623 76.117665)">BAZ ÇİZGİ</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 11px; font-family: 'Inter', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #f3ecde" x="22.843019" y="108.362613" transform="rotate(-0 22.843019 108.362613)">Jev C</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 11px; font-family: 'Inter', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #aaa191" x="90.645283" y="108.362613" transform="rotate(-0 90.645283 108.362613)">%58,3</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 11px; font-family: 'Inter', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #aaa191" x="163.290566" y="108.362613" transform="rotate(-0 163.290566 108.362613)">%45,8</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 11px; font-family: 'Inter', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #aaa191" x="235.935849" y="108.362613" transform="rotate(-0 235.935849 108.362613)">1,48×</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 11px; font-family: 'Inter', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #aaa191" x="318.26717" y="108.362613" transform="rotate(-0 318.26717 108.362613)">0,279 / 0,220</text>
+   </g>
+   <g id="text_17">
+    <g id="patch_3">
+     <path d="M 431.174623 113.106023 
+L 512.175482 113.106023 
+L 512.175482 95.490203 
+L 431.174623 95.490203 
+L 431.174623 113.106023 
+z
+" style="fill: none; stroke: #c4785c; stroke-width: 0.9; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #c4785c" x="434.499623" y="107.498797" transform="rotate(-0 434.499623 107.498797)">DESTEKLENMEDİ</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 11px; font-family: 'Inter', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #f3ecde" x="22.843019" y="139.743745" transform="rotate(-0 22.843019 139.743745)">Jev D</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 11px; font-family: 'Inter', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #aaa191" x="90.645283" y="139.743745" transform="rotate(-0 90.645283 139.743745)">%58,3</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 11px; font-family: 'Inter', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #aaa191" x="163.290566" y="139.743745" transform="rotate(-0 163.290566 139.743745)">%39,6</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 11px; font-family: 'Inter', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #aaa191" x="235.935849" y="139.743745" transform="rotate(-0 235.935849 139.743745)">2,52×</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 11px; font-family: 'Inter', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #aaa191" x="318.26717" y="139.743745" transform="rotate(-0 318.26717 139.743745)">0,220 / 0,136</text>
+   </g>
+   <g id="text_23">
+    <g id="patch_4">
+     <path d="M 431.174623 144.487155 
+L 512.175482 144.487155 
+L 512.175482 126.871335 
+L 431.174623 126.871335 
+L 431.174623 144.487155 
+z
+" style="fill: none; stroke: #c4785c; stroke-width: 0.9; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #c4785c" x="434.499623" y="138.879929" transform="rotate(-0 434.499623 138.879929)">DESTEKLENMEDİ</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 11px; font-family: 'Inter', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #f3ecde" x="22.843019" y="171.124877" transform="rotate(-0 22.843019 171.124877)">Jev E</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 11px; font-family: 'Inter', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #aaa191" x="90.645283" y="171.124877" transform="rotate(-0 90.645283 171.124877)">%58,3</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 11px; font-family: 'Inter', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #aaa191" x="163.290566" y="171.124877" transform="rotate(-0 163.290566 171.124877)">%41,7</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 11px; font-family: 'Inter', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #aaa191" x="235.935849" y="171.124877" transform="rotate(-0 235.935849 171.124877)">5,94×</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 11px; font-family: 'Inter', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #aaa191" x="318.26717" y="171.124877" transform="rotate(-0 318.26717 171.124877)">0,332 / 0,381</text>
+   </g>
+   <g id="text_29">
+    <g id="patch_5">
+     <path d="M 431.174623 175.868288 
+L 512.175482 175.868288 
+L 512.175482 158.252467 
+L 431.174623 158.252467 
+L 431.174623 175.868288 
+z
+" style="fill: none; stroke: #c4785c; stroke-width: 0.9; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #c4785c" x="434.499623" y="170.261061" transform="rotate(-0 434.499623 170.261061)">DESTEKLENMEDİ</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 10px; font-family: 'Inter', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #756e63" x="22.843019" y="195.303396" transform="rotate(-0 22.843019 195.303396)">C/D/E için genelleme kararı: FAYDA YOK</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pb6e4d528b4">
+   <rect x="18" y="18" width="513.36" height="166.32"/>
+  </clipPath>
+ </defs>
+</svg>

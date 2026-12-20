@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Let's Optimize Something</title>
+    <link>https://letsoptimizesomething.blog/tr/</link>
+    <description>Yazı, düşünme, deneyler ve araştırma notları için kişisel teknik journal.</description>
+    <language>tr</language>
+    <item><title>Küçük bir yerel modelde bilgi grafiği kazandı</title><link>https://letsoptimizesomething.blog/tr/writing/rag-cag-kag/</link><guid>https://letsoptimizesomething.blog/tr/writing/rag-cag-kag/</guid><description>Aynı 4B modele aynı 200 soruyu RAG, CAG ve KAG ile sorduk. Tek model, tek koşu.</description><pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate></item>
+    <item><title>Altı Konsey Tek Bir Modeli Geçemediğinde: Sınırlı Yapay Zekâ Kararlarında Council Ablasyonu</title><link>https://letsoptimizesomething.blog/tr/writing/council-ablasyonu-sinirli-kararlar/</link><guid>https://letsoptimizesomething.blog/tr/writing/council-ablasyonu-sinirli-kararlar/</guid><description>Altı farklı model konseyi tasarımı, ayrılmış 71 ML yönetişim sorusunda önceden kayda geçirilmiş bir testle sınandı. En iyi tek model 71 vakanın 70&#x27;ini doğru cevapladı; iki konsey ona eşit kaldı, dördü 69&#x27;da kaldı, hiçbiri kazanamadı ve her konsey aynı doğruluktaki en ucuz tek modelden pahalıya geldi. Bu benchmark&#x27;la sınırlı bir tavan sonucu.</description></item>
+    <item><title>CoT, ToT, GoT: Akıl Yürütme Topolojisi AutoML Kararlarını Gerçekten İyileştiriyor mu?</title><link>https://letsoptimizesomething.blog/tr/writing/reasoning-topolojisi-automl-kararlari/</link><guid>https://letsoptimizesomething.blog/tr/writing/reasoning-topolojisi-automl-kararlari/</guid><description>Aynı kararı vermenin dört yolu: doğrudan cevaplamak, zincir halinde akıl yürütmek, bir ağaç açmak ya da iddialardan bir graf kurmak. Aynı yerel 7B model, aynı ölçülmüş kanıt, 9 görülmemiş veri seti. Hiçbir ikili arasında doğruluk farkı tespit etmedik; ağaç ve graf, doğrudan cevabın 8,8× ve 12,1× hesaplamasına mal oldu. Daha güçlü, barındırılan bir modelde her topoloji doğrudan cevaptan daha az doğruydu.</description></item>
+    <item><title>Bir AutoML Sistemi Verinizi Gerçekten Anlıyor mu? Semantik Bağlam Üzerine Bir Ablation Deneyi</title><link>https://letsoptimizesomething.blog/tr/writing/semantik-baglam-veri-anlama/</link><guid>https://letsoptimizesomething.blog/tr/writing/semantik-baglam-veri-anlama/</guid><description>Beş seviye semantik bağlam, aynı tuzaklı veri setleri, aynı yerel 7B model. Veri sözlüğü ve iş kuralları, görülmemiş veri setlerinde sızıntısız bir pipeline&#x27;ı daha olası kıldı; ek bir doğrulama aşaması kılmadı ve hiçbir koşul sözlükte neyin eksik olduğunu fark etmedi. Daha güçlü barındırılan modeller anlamın çoğunu kolon adlarından çıkardı; anonim kolonlarda sonucu yine sözlük belirledi.</description></item>
+    <item><title>Typed Bir Karar Modelini 2,6 Kat İyileştirdik — Görülmemiş Veri Setlerinde Avantaj Korunmadı</title><link>https://letsoptimizesomething.blog/tr/writing/jev-ile-sinirli-karar-deneyleri/</link><guid>https://letsoptimizesomething.blog/tr/writing/jev-ile-sinirli-karar-deneyleri/</guid><description>Bir AutoML sisteminin içinde, bounded decision modeliyle beş sözleşme deneyi. Anlamsal açıklamalar tek bir karar türünde doğruluğu %22,6&#x27;dan %58,1&#x27;e çıkardı; altı görülmemiş veri setinde ise daha zengin semantik, yapılandırılmış durum ve ayrıştırma hiçbir şey eklemedi.</description></item>
+    <item>
+      <title>Satranç Motorlarının Kısa Tarihi</title>
+      <link>https://letsoptimizesomething.blog/tr/writing/satranc-motorlarinin-kisa-tarihi/</link>
+      <guid>https://letsoptimizesomething.blog/tr/writing/satranc-motorlarinin-kisa-tarihi/</guid>
+      <description>Shannon'ın oyun ağacı tahmininden AlphaZero'ya: modern satranç motorlarını şekillendiren fikirler.</description>
+    </item>
+    <item>
+      <title>What a Chess Engine Actually Does</title>
+      <link>https://letsoptimizesomething.blog/tr/writing/atropos-giris/</link>
+      <guid>https://letsoptimizesomething.blog/tr/writing/atropos-giris/</guid>
+      <description>Bir satranç motorunun ağacı nasıl daralttığına, pozisyonları nasıl modellediğine ve aramayı nasıl seçtiğine dair ilk yazı.</description>
+    </item>
+  </channel>
+</rss>
