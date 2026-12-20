@@ -4,7 +4,7 @@ window.LOS_INDEX = [
     "t": "On a small local model, the knowledge graph won",
     "u": "/en/writing/rag-cag-kag/",
     "k": "Writing",
-    "s": "We asked the same 4B model the same 200 questions with RAG, CAG and KAG. One model, one run. rag cag kag llm measurement"
+    "s": "The same 4B model was asked the same 200 questions with RAG, CAG and KAG. One model, one run. rag cag kag llm measurement"
   },
   {
     "t": "What a Chess Engine Actually Does",
